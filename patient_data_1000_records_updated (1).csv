@@ -1,0 +1,1001 @@
+patient_id,age,gender,disease,admission_date,discharge_date,admission_detail,readmitted,treatment_outcome,hospital
+1,4,Other,COVID-19,2023-11-24,2023-11-28,Accident case,True,Critical,Global Health Center
+2,70,Male,Heart Disease,2023-12-13,2024-01-06,Referred by doctor,True,Improved,Global Health Center
+3,65,Other,Diabetes,2023-04-22,2023-04-30,Accident case,False,Critical,Apollo Hospital
+4,1,Male,Cancer,2023-10-29,2023-11-07,Referred by doctor,False,Recovered,City Hospital
+5,44,Male,Diabetes,2023-04-21,2023-05-16,Referred by doctor,True,Recovered,Care Hospital
+6,6,Other,Hypertension,2023-11-06,2023-11-15,Severe symptoms,False,Improved,Fortis Hospital
+7,81,Other,COVID-19,2023-05-31,2023-06-27,Accident case,True,Improved,City Hospital
+8,30,Male,Hypertension,2023-05-29,2023-06-01,Routine checkup,False,Recovered,City Hospital
+9,27,Other,COVID-19,2023-07-09,2023-07-21,Severe symptoms,True,Critical,City Hospital
+10,35,Other,Cancer,2023-08-25,2023-09-07,Accident case,False,Improved,City Hospital
+11,41,Female,COVID-19,2023-01-17,2023-02-12,Severe symptoms,True,Recovered,City Hospital
+12,51,Other,Hypertension,2023-12-02,2023-12-18,Surgery required,False,Critical,City Hospital
+13,34,Other,Heart Disease,2023-10-15,2023-11-02,Referred by doctor,False,Recovered,City Hospital
+14,64,Male,Diabetes,2023-03-12,2023-03-29,Severe symptoms,True,Critical,Apollo Hospital
+15,50,Female,Heart Disease,2023-11-02,2023-11-05,ICU admission,False,Improved,Global Health Center
+16,69,Female,Cancer,2023-12-16,2024-01-14,Emergency admission,True,Recovered,Apollo Hospital
+17,1,Other,Cancer,2023-03-22,2023-04-06,Routine checkup,True,Improved,Care Hospital
+18,78,Male,Asthma,2023-11-24,2023-12-11,Emergency admission,True,Improved,Fortis Hospital
+19,3,Male,COVID-19,2023-06-15,2023-07-01,Routine checkup,True,Improved,City Hospital
+20,11,Other,Hypertension,2023-10-18,2023-10-21,Severe symptoms,True,Critical,Apollo Hospital
+21,34,Other,Heart Disease,2023-10-09,2023-10-15,Referred by doctor,True,Critical,Care Hospital
+22,84,Female,Hypertension,2023-07-24,2023-08-15,ICU admission,True,Critical,City Hospital
+23,3,Other,Heart Disease,2023-02-02,2023-02-13,Accident case,True,Improved,Global Health Center
+24,8,Male,Diabetes,2023-12-29,2024-01-19,Follow-up admission,False,Improved,Fortis Hospital
+25,86,Female,Asthma,2023-05-02,2023-05-11,Surgery required,False,Critical,Apollo Hospital
+26,13,Male,Cancer,2023-07-28,2023-08-04,Referred by doctor,False,Deceased,Apollo Hospital
+27,7,Other,Cancer,2023-08-28,2023-09-25,Severe symptoms,True,Deceased,Care Hospital
+28,25,Male,Heart Disease,2023-02-25,2023-03-05,ICU admission,True,Deceased,City Hospital
+29,32,Male,Hypertension,2023-05-23,2023-06-07,Severe symptoms,True,Improved,Global Health Center
+30,53,Female,Hypertension,2023-05-02,2023-05-08,Accident case,False,Improved,City Hospital
+31,50,Female,Hypertension,2023-07-14,2023-07-15,Routine checkup,False,Deceased,City Hospital
+32,28,Male,Heart Disease,2023-04-08,2023-04-18,Follow-up admission,False,Improved,Global Health Center
+33,65,Other,Asthma,2023-10-27,2023-11-12,Follow-up admission,True,Critical,Global Health Center
+34,87,Male,Hypertension,2023-11-01,2023-11-04,Severe symptoms,True,Improved,Fortis Hospital
+35,85,Other,Heart Disease,2023-02-11,2023-02-25,Emergency admission,False,Critical,Care Hospital
+36,51,Male,Cancer,2023-05-03,2023-05-12,Routine checkup,False,Recovered,Global Health Center
+37,80,Other,Diabetes,2023-01-05,2023-01-20,Severe symptoms,True,Recovered,City Hospital
+38,9,Male,COVID-19,2023-06-28,2023-07-27,Routine checkup,True,Deceased,Fortis Hospital
+39,79,Other,Heart Disease,2023-12-27,2024-01-06,Follow-up admission,False,Improved,City Hospital
+40,14,Other,Heart Disease,2023-05-16,2023-05-20,Surgery required,False,Recovered,Fortis Hospital
+41,44,Male,Cancer,2023-04-18,2023-05-11,Routine checkup,False,Recovered,Global Health Center
+42,55,Female,Diabetes,2023-02-17,2023-03-10,Follow-up admission,False,Critical,Care Hospital
+43,57,Other,Cancer,2023-03-24,2023-04-17,Referred by doctor,True,Improved,Global Health Center
+44,20,Other,Diabetes,2023-12-20,2024-01-18,Emergency admission,True,Deceased,City Hospital
+45,47,Male,COVID-19,2023-01-22,2023-02-01,Accident case,True,Improved,Care Hospital
+46,53,Other,Cancer,2023-10-14,2023-11-12,Surgery required,True,Critical,City Hospital
+47,23,Other,COVID-19,2023-07-31,2023-08-01,Referred by doctor,True,Recovered,City Hospital
+48,49,Male,Hypertension,2023-12-26,2023-12-30,Accident case,True,Deceased,Care Hospital
+49,30,Male,Diabetes,2023-06-06,2023-07-03,Accident case,False,Recovered,Care Hospital
+50,36,Female,Cancer,2023-02-05,2023-03-02,Referred by doctor,False,Improved,Global Health Center
+51,75,Female,Diabetes,2023-05-14,2023-05-20,Severe symptoms,False,Recovered,Care Hospital
+52,66,Male,Hypertension,2023-08-12,2023-09-01,Accident case,False,Improved,Apollo Hospital
+53,69,Other,Cancer,2023-01-01,2023-01-18,Accident case,False,Deceased,Global Health Center
+54,43,Other,COVID-19,2023-12-07,2024-01-06,Severe symptoms,False,Recovered,Apollo Hospital
+55,90,Female,Heart Disease,2023-06-17,2023-06-30,Surgery required,True,Deceased,Apollo Hospital
+56,23,Other,Heart Disease,2023-12-13,2024-01-06,Routine checkup,False,Improved,Care Hospital
+57,56,Other,Heart Disease,2023-05-27,2023-06-03,Emergency admission,False,Deceased,Apollo Hospital
+58,66,Female,Cancer,2023-12-12,2023-12-19,Surgery required,True,Recovered,Fortis Hospital
+59,80,Female,Diabetes,2023-12-06,2023-12-27,Accident case,False,Critical,City Hospital
+60,6,Male,Hypertension,2023-03-17,2023-03-18,Severe symptoms,False,Deceased,Fortis Hospital
+61,90,Female,Hypertension,2023-04-10,2023-05-03,Referred by doctor,True,Critical,Global Health Center
+62,55,Male,Asthma,2023-02-24,2023-03-21,ICU admission,True,Critical,Global Health Center
+63,60,Other,Heart Disease,2023-08-22,2023-08-27,Emergency admission,False,Deceased,Fortis Hospital
+64,21,Other,Hypertension,2023-08-17,2023-09-15,ICU admission,False,Critical,Care Hospital
+65,81,Male,COVID-19,2023-09-24,2023-10-10,ICU admission,True,Recovered,City Hospital
+66,41,Other,Diabetes,2023-05-20,2023-05-31,Surgery required,True,Critical,Apollo Hospital
+67,28,Male,Hypertension,2023-12-22,2023-12-27,Referred by doctor,False,Deceased,Apollo Hospital
+68,54,Female,Heart Disease,2023-02-01,2023-02-08,Follow-up admission,False,Deceased,Global Health Center
+69,50,Female,Heart Disease,2023-06-30,2023-07-10,Accident case,False,Critical,Care Hospital
+70,4,Female,COVID-19,2023-08-12,2023-08-28,Referred by doctor,True,Deceased,City Hospital
+71,4,Female,Heart Disease,2023-11-15,2023-12-03,Follow-up admission,True,Deceased,City Hospital
+72,7,Female,Hypertension,2023-08-25,2023-08-31,Emergency admission,True,Deceased,Care Hospital
+73,49,Female,Hypertension,2023-06-22,2023-07-17,Routine checkup,True,Deceased,Global Health Center
+74,45,Male,Cancer,2023-10-04,2023-10-06,Severe symptoms,True,Improved,City Hospital
+75,3,Other,Asthma,2023-04-13,2023-05-10,Accident case,True,Deceased,Global Health Center
+76,60,Other,COVID-19,2023-10-16,2023-10-23,Emergency admission,True,Improved,City Hospital
+77,75,Male,COVID-19,2023-06-09,2023-06-13,Referred by doctor,False,Critical,Global Health Center
+78,81,Male,Diabetes,2023-10-31,2023-11-23,Routine checkup,True,Improved,Care Hospital
+79,85,Female,Diabetes,2023-09-30,2023-10-14,Emergency admission,True,Deceased,Apollo Hospital
+80,47,Other,Hypertension,2023-02-24,2023-03-10,Surgery required,False,Critical,Fortis Hospital
+81,79,Other,Hypertension,2023-11-30,2023-12-09,ICU admission,False,Recovered,Care Hospital
+82,12,Female,Hypertension,2023-05-06,2023-06-02,Accident case,False,Deceased,Care Hospital
+83,42,Male,Hypertension,2023-01-15,2023-01-31,Accident case,False,Recovered,Care Hospital
+84,77,Other,COVID-19,2023-05-24,2023-06-22,Follow-up admission,True,Improved,City Hospital
+85,72,Male,Cancer,2023-07-28,2023-08-13,ICU admission,False,Deceased,Global Health Center
+86,29,Female,Cancer,2023-02-17,2023-02-27,Accident case,False,Recovered,Apollo Hospital
+87,45,Female,Cancer,2023-10-11,2023-10-28,Emergency admission,False,Deceased,Care Hospital
+88,30,Male,Cancer,2023-06-06,2023-06-15,Accident case,False,Improved,Fortis Hospital
+89,25,Male,Cancer,2023-12-20,2023-12-26,ICU admission,False,Recovered,Global Health Center
+90,30,Female,Asthma,2023-04-10,2023-04-20,Routine checkup,True,Critical,Care Hospital
+91,71,Female,Cancer,2023-01-24,2023-01-26,Surgery required,False,Improved,Global Health Center
+92,61,Female,Hypertension,2023-10-21,2023-10-31,Emergency admission,True,Improved,Care Hospital
+93,9,Female,Hypertension,2023-09-02,2023-09-06,Severe symptoms,True,Critical,City Hospital
+94,11,Male,Diabetes,2023-10-16,2023-10-26,Referred by doctor,True,Deceased,Apollo Hospital
+95,76,Female,COVID-19,2023-08-15,2023-08-25,Follow-up admission,True,Critical,City Hospital
+96,11,Male,Asthma,2023-05-16,2023-06-07,Surgery required,True,Critical,Global Health Center
+97,89,Other,Hypertension,2023-07-29,2023-08-13,Routine checkup,True,Critical,Care Hospital
+98,90,Female,Diabetes,2023-12-28,2024-01-07,Accident case,False,Critical,Apollo Hospital
+99,29,Other,Asthma,2023-02-28,2023-03-18,Routine checkup,True,Improved,Global Health Center
+100,40,Other,Cancer,2023-03-26,2023-04-21,Routine checkup,False,Improved,Apollo Hospital
+101,90,Female,COVID-19,2023-12-19,2023-12-29,ICU admission,False,Improved,Fortis Hospital
+102,56,Other,COVID-19,2023-01-21,2023-02-19,Routine checkup,True,Improved,City Hospital
+103,74,Other,Diabetes,2023-12-12,2024-01-08,Routine checkup,True,Critical,Apollo Hospital
+104,57,Female,Asthma,2023-09-23,2023-10-14,Referred by doctor,False,Improved,Apollo Hospital
+105,43,Female,Cancer,2023-06-28,2023-07-12,Severe symptoms,True,Recovered,Apollo Hospital
+106,37,Other,Hypertension,2023-12-22,2024-01-07,Follow-up admission,False,Improved,Care Hospital
+107,15,Female,Heart Disease,2023-05-10,2023-05-21,Follow-up admission,False,Deceased,Global Health Center
+108,47,Other,Hypertension,2023-04-07,2023-04-24,ICU admission,True,Critical,Care Hospital
+109,37,Female,Cancer,2023-10-09,2023-10-14,ICU admission,True,Improved,Fortis Hospital
+110,21,Female,Heart Disease,2023-05-03,2023-05-26,Follow-up admission,False,Improved,City Hospital
+111,16,Other,Asthma,2023-02-28,2023-03-15,ICU admission,False,Recovered,Apollo Hospital
+112,32,Female,Heart Disease,2023-09-05,2023-09-21,Surgery required,False,Critical,Fortis Hospital
+113,18,Male,COVID-19,2023-09-18,2023-10-12,Referred by doctor,False,Recovered,Global Health Center
+114,39,Other,Heart Disease,2023-05-25,2023-06-18,ICU admission,True,Deceased,Fortis Hospital
+115,43,Other,Heart Disease,2023-09-05,2023-09-17,Referred by doctor,False,Recovered,City Hospital
+116,74,Female,Asthma,2023-12-24,2024-01-01,Referred by doctor,True,Recovered,Apollo Hospital
+117,49,Female,Cancer,2023-12-28,2024-01-27,Surgery required,False,Improved,City Hospital
+118,43,Male,Hypertension,2023-09-15,2023-10-04,Severe symptoms,False,Improved,City Hospital
+119,84,Male,Diabetes,2023-07-29,2023-08-26,ICU admission,False,Recovered,Fortis Hospital
+120,84,Male,COVID-19,2023-12-21,2024-01-03,Referred by doctor,False,Deceased,Fortis Hospital
+121,9,Male,Cancer,2023-01-19,2023-02-08,Routine checkup,True,Improved,Apollo Hospital
+122,82,Other,Diabetes,2023-02-20,2023-03-17,ICU admission,True,Recovered,Global Health Center
+123,8,Female,COVID-19,2023-01-24,2023-02-04,Emergency admission,False,Critical,City Hospital
+124,73,Other,Asthma,2023-09-29,2023-10-13,Surgery required,True,Improved,Fortis Hospital
+125,88,Male,Hypertension,2023-07-15,2023-08-04,Surgery required,True,Deceased,Care Hospital
+126,86,Male,Hypertension,2023-08-24,2023-09-02,Routine checkup,True,Improved,Apollo Hospital
+127,39,Other,Hypertension,2023-06-26,2023-07-15,Routine checkup,False,Recovered,City Hospital
+128,62,Male,Asthma,2023-07-16,2023-08-13,Referred by doctor,False,Recovered,Care Hospital
+129,85,Female,COVID-19,2023-01-12,2023-02-08,Follow-up admission,True,Deceased,Care Hospital
+130,46,Male,Cancer,2023-04-28,2023-05-18,Accident case,False,Critical,Global Health Center
+131,6,Female,Hypertension,2023-11-18,2023-12-09,Follow-up admission,False,Critical,Global Health Center
+132,54,Male,Asthma,2023-06-01,2023-06-12,Surgery required,False,Recovered,City Hospital
+133,62,Female,Cancer,2023-05-12,2023-06-11,Emergency admission,True,Deceased,Global Health Center
+134,29,Other,Cancer,2023-03-14,2023-04-08,Referred by doctor,False,Improved,Apollo Hospital
+135,69,Male,Hypertension,2023-01-08,2023-01-17,Emergency admission,False,Deceased,Care Hospital
+136,30,Female,Diabetes,2023-02-25,2023-03-19,Emergency admission,True,Improved,Apollo Hospital
+137,84,Female,Diabetes,2023-12-25,2024-01-04,Surgery required,True,Improved,Care Hospital
+138,13,Male,Heart Disease,2023-09-10,2023-09-14,Surgery required,False,Deceased,Care Hospital
+139,90,Other,Hypertension,2023-12-10,2024-01-03,Surgery required,False,Improved,Apollo Hospital
+140,36,Male,Cancer,2023-11-12,2023-11-26,Emergency admission,True,Deceased,Apollo Hospital
+141,47,Male,Cancer,2023-05-01,2023-05-29,Emergency admission,False,Improved,Apollo Hospital
+142,16,Female,Diabetes,2023-05-22,2023-05-29,Accident case,True,Improved,Care Hospital
+143,73,Male,Diabetes,2023-05-05,2023-05-10,Accident case,True,Critical,Care Hospital
+144,77,Male,COVID-19,2023-03-17,2023-04-12,Surgery required,True,Recovered,City Hospital
+145,4,Male,Diabetes,2023-02-26,2023-03-20,Emergency admission,True,Recovered,Global Health Center
+146,7,Male,Cancer,2023-03-31,2023-04-09,Referred by doctor,True,Improved,Apollo Hospital
+147,47,Other,Heart Disease,2023-08-18,2023-09-12,Severe symptoms,False,Critical,Fortis Hospital
+148,85,Other,COVID-19,2023-01-23,2023-02-16,ICU admission,True,Improved,Apollo Hospital
+149,88,Male,Hypertension,2023-07-25,2023-08-08,ICU admission,True,Improved,Care Hospital
+150,9,Male,COVID-19,2023-11-08,2023-11-13,Emergency admission,False,Recovered,Apollo Hospital
+151,56,Male,Cancer,2023-09-16,2023-10-06,Severe symptoms,True,Deceased,Apollo Hospital
+152,44,Female,Hypertension,2023-04-27,2023-05-11,Referred by doctor,True,Recovered,Apollo Hospital
+153,33,Female,Asthma,2023-06-10,2023-07-02,ICU admission,True,Improved,Global Health Center
+154,13,Other,Cancer,2023-02-17,2023-03-03,Emergency admission,True,Improved,Fortis Hospital
+155,43,Other,Diabetes,2023-10-15,2023-11-02,Referred by doctor,False,Deceased,Global Health Center
+156,40,Female,Diabetes,2023-05-28,2023-06-17,Accident case,True,Deceased,City Hospital
+157,72,Female,Diabetes,2023-02-25,2023-03-09,Routine checkup,True,Deceased,Fortis Hospital
+158,87,Other,Heart Disease,2023-11-15,2023-12-05,Follow-up admission,False,Improved,City Hospital
+159,40,Female,COVID-19,2023-05-20,2023-06-12,Follow-up admission,True,Critical,Fortis Hospital
+160,9,Male,Cancer,2023-12-03,2023-12-16,Follow-up admission,True,Critical,Apollo Hospital
+161,44,Male,COVID-19,2023-08-03,2023-08-18,Routine checkup,False,Improved,Global Health Center
+162,80,Male,Cancer,2023-03-21,2023-03-27,Severe symptoms,False,Deceased,Apollo Hospital
+163,57,Female,COVID-19,2023-09-06,2023-09-26,Accident case,True,Recovered,Apollo Hospital
+164,87,Other,Heart Disease,2023-02-26,2023-03-08,ICU admission,False,Improved,City Hospital
+165,8,Male,Asthma,2023-07-22,2023-08-11,Routine checkup,True,Critical,Care Hospital
+166,16,Male,Hypertension,2023-05-29,2023-06-09,Referred by doctor,True,Critical,Apollo Hospital
+167,30,Other,Heart Disease,2023-09-30,2023-10-23,Emergency admission,True,Deceased,Global Health Center
+168,59,Male,COVID-19,2023-08-12,2023-08-13,Referred by doctor,False,Deceased,Care Hospital
+169,3,Female,Asthma,2023-02-28,2023-03-13,ICU admission,False,Improved,Apollo Hospital
+170,56,Other,Hypertension,2023-02-24,2023-03-04,Severe symptoms,False,Recovered,Care Hospital
+171,22,Male,Heart Disease,2023-04-24,2023-05-05,Severe symptoms,True,Recovered,Care Hospital
+172,19,Male,Diabetes,2023-11-27,2023-12-24,Surgery required,False,Critical,City Hospital
+173,84,Male,Asthma,2023-11-05,2023-11-10,ICU admission,False,Deceased,Fortis Hospital
+174,80,Female,Cancer,2023-11-26,2023-12-17,Emergency admission,True,Deceased,Global Health Center
+175,81,Female,COVID-19,2023-08-29,2023-09-13,Follow-up admission,False,Improved,Care Hospital
+176,5,Male,COVID-19,2023-08-25,2023-09-09,Routine checkup,True,Improved,Fortis Hospital
+177,50,Female,Heart Disease,2023-11-01,2023-11-18,Follow-up admission,False,Critical,Care Hospital
+178,65,Male,Diabetes,2023-11-06,2023-11-22,ICU admission,True,Recovered,Global Health Center
+179,23,Male,Asthma,2023-09-16,2023-10-07,ICU admission,False,Critical,Care Hospital
+180,37,Female,Hypertension,2023-07-10,2023-08-09,Emergency admission,True,Recovered,Global Health Center
+181,72,Other,Hypertension,2023-06-18,2023-06-22,Routine checkup,False,Critical,Care Hospital
+182,85,Male,COVID-19,2023-02-11,2023-03-02,Routine checkup,False,Critical,Fortis Hospital
+183,40,Other,Hypertension,2023-12-29,2024-01-01,Emergency admission,True,Improved,Apollo Hospital
+184,3,Female,COVID-19,2023-09-18,2023-09-30,Surgery required,True,Recovered,Apollo Hospital
+185,18,Male,Diabetes,2023-04-09,2023-04-17,Routine checkup,True,Improved,Care Hospital
+186,77,Female,Asthma,2023-11-13,2023-11-18,Surgery required,True,Critical,Apollo Hospital
+187,47,Other,Cancer,2023-01-23,2023-02-06,Accident case,False,Recovered,Apollo Hospital
+188,31,Female,Hypertension,2023-04-30,2023-05-18,Accident case,False,Deceased,Apollo Hospital
+189,49,Other,Heart Disease,2023-05-25,2023-06-19,Referred by doctor,True,Critical,Fortis Hospital
+190,33,Male,Cancer,2023-03-12,2023-04-09,ICU admission,False,Improved,Fortis Hospital
+191,11,Male,COVID-19,2023-03-05,2023-03-15,ICU admission,True,Deceased,Global Health Center
+192,58,Female,Diabetes,2023-04-24,2023-05-21,Referred by doctor,True,Deceased,Fortis Hospital
+193,50,Male,COVID-19,2023-07-11,2023-07-19,Accident case,True,Recovered,Global Health Center
+194,19,Male,Diabetes,2023-11-29,2023-12-10,Routine checkup,False,Critical,Apollo Hospital
+195,1,Male,Diabetes,2023-08-18,2023-09-07,Routine checkup,True,Critical,Fortis Hospital
+196,55,Male,COVID-19,2023-11-08,2023-11-25,Accident case,False,Improved,Global Health Center
+197,82,Other,Hypertension,2023-05-03,2023-05-17,Severe symptoms,True,Deceased,Fortis Hospital
+198,81,Other,Heart Disease,2023-10-02,2023-10-03,Accident case,True,Recovered,Apollo Hospital
+199,46,Male,Heart Disease,2023-01-01,2023-01-21,Referred by doctor,True,Improved,Fortis Hospital
+200,68,Other,Heart Disease,2023-07-04,2023-07-07,Follow-up admission,False,Deceased,Global Health Center
+201,48,Female,Cancer,2023-11-22,2023-12-05,Follow-up admission,False,Improved,Care Hospital
+202,85,Other,Diabetes,2023-05-04,2023-05-28,Emergency admission,True,Improved,Care Hospital
+203,83,Male,Cancer,2023-10-07,2023-10-18,ICU admission,False,Critical,City Hospital
+204,59,Male,COVID-19,2023-02-02,2023-02-25,Accident case,True,Critical,Global Health Center
+205,40,Other,Hypertension,2023-06-11,2023-07-11,ICU admission,False,Improved,City Hospital
+206,7,Other,COVID-19,2023-05-27,2023-06-08,Routine checkup,True,Recovered,Apollo Hospital
+207,57,Female,COVID-19,2023-07-24,2023-08-17,Surgery required,False,Deceased,Care Hospital
+208,11,Other,Hypertension,2023-09-23,2023-10-02,Severe symptoms,False,Critical,Fortis Hospital
+209,14,Male,COVID-19,2023-05-31,2023-06-11,Routine checkup,False,Deceased,Fortis Hospital
+210,89,Female,COVID-19,2023-08-07,2023-08-13,ICU admission,True,Recovered,Fortis Hospital
+211,82,Male,Diabetes,2023-08-11,2023-08-20,Referred by doctor,False,Critical,Global Health Center
+212,78,Other,Hypertension,2023-03-15,2023-04-12,Follow-up admission,True,Improved,City Hospital
+213,47,Female,Heart Disease,2023-11-27,2023-12-09,Follow-up admission,True,Deceased,Care Hospital
+214,10,Other,Asthma,2023-07-10,2023-07-25,Emergency admission,False,Recovered,Care Hospital
+215,4,Other,Asthma,2023-05-08,2023-05-12,ICU admission,False,Improved,Care Hospital
+216,58,Male,Heart Disease,2023-05-14,2023-06-06,Routine checkup,False,Critical,Global Health Center
+217,10,Female,Asthma,2023-03-11,2023-04-08,ICU admission,True,Recovered,Care Hospital
+218,71,Other,COVID-19,2023-12-30,2024-01-02,Routine checkup,True,Critical,Care Hospital
+219,16,Male,Asthma,2023-09-18,2023-09-26,Accident case,False,Improved,Care Hospital
+220,48,Female,Heart Disease,2023-10-11,2023-10-30,Surgery required,True,Improved,Care Hospital
+221,62,Other,Hypertension,2023-07-23,2023-08-15,Referred by doctor,True,Critical,Care Hospital
+222,58,Female,Cancer,2023-11-25,2023-11-28,Emergency admission,True,Critical,City Hospital
+223,8,Male,Heart Disease,2023-08-10,2023-08-27,Surgery required,False,Critical,City Hospital
+224,29,Female,Heart Disease,2023-06-15,2023-07-15,Routine checkup,True,Recovered,City Hospital
+225,36,Male,Cancer,2023-11-22,2023-12-10,Routine checkup,True,Critical,Fortis Hospital
+226,22,Other,Heart Disease,2023-10-25,2023-10-30,Emergency admission,True,Improved,Global Health Center
+227,74,Female,Cancer,2023-01-24,2023-02-14,Accident case,False,Improved,Apollo Hospital
+228,38,Other,COVID-19,2023-11-18,2023-12-06,ICU admission,True,Deceased,Care Hospital
+229,89,Male,Asthma,2023-08-21,2023-08-24,ICU admission,False,Deceased,Apollo Hospital
+230,78,Male,COVID-19,2023-04-15,2023-04-26,Emergency admission,False,Deceased,City Hospital
+231,72,Male,COVID-19,2023-07-09,2023-07-26,Accident case,False,Improved,Care Hospital
+232,19,Male,Diabetes,2023-08-19,2023-08-27,Routine checkup,False,Deceased,City Hospital
+233,42,Other,Cancer,2023-03-23,2023-04-19,Emergency admission,True,Critical,Apollo Hospital
+234,64,Female,Hypertension,2023-09-21,2023-10-06,Follow-up admission,True,Deceased,Fortis Hospital
+235,28,Other,COVID-19,2023-08-23,2023-08-31,Follow-up admission,True,Recovered,Apollo Hospital
+236,84,Other,Hypertension,2023-11-02,2023-12-01,Routine checkup,True,Improved,Apollo Hospital
+237,34,Other,COVID-19,2023-03-10,2023-04-08,Referred by doctor,False,Improved,Apollo Hospital
+238,72,Male,COVID-19,2023-01-27,2023-02-15,Routine checkup,True,Deceased,Fortis Hospital
+239,71,Female,Heart Disease,2023-08-19,2023-09-13,Severe symptoms,True,Improved,Apollo Hospital
+240,44,Other,COVID-19,2023-07-11,2023-08-06,Surgery required,True,Deceased,Fortis Hospital
+241,5,Male,Cancer,2023-01-21,2023-01-23,Emergency admission,False,Deceased,City Hospital
+242,66,Male,COVID-19,2023-11-07,2023-12-06,Emergency admission,True,Deceased,Fortis Hospital
+243,44,Other,Heart Disease,2023-06-03,2023-06-22,ICU admission,False,Deceased,Global Health Center
+244,87,Male,Hypertension,2023-07-08,2023-07-19,Routine checkup,True,Deceased,Care Hospital
+245,75,Other,Asthma,2023-12-02,2023-12-28,Follow-up admission,False,Critical,Fortis Hospital
+246,80,Female,Asthma,2023-11-19,2023-12-13,Accident case,True,Improved,City Hospital
+247,41,Female,Asthma,2023-01-10,2023-01-25,Referred by doctor,True,Deceased,Fortis Hospital
+248,61,Other,Cancer,2023-11-10,2023-12-10,Follow-up admission,True,Critical,Fortis Hospital
+249,62,Other,Hypertension,2023-06-16,2023-07-08,Emergency admission,True,Deceased,Fortis Hospital
+250,46,Other,Cancer,2023-06-25,2023-07-13,Routine checkup,False,Critical,City Hospital
+251,39,Male,COVID-19,2023-05-23,2023-06-10,Routine checkup,True,Deceased,Care Hospital
+252,72,Other,COVID-19,2023-09-03,2023-09-15,Routine checkup,True,Deceased,Apollo Hospital
+253,19,Female,Diabetes,2023-06-26,2023-07-21,Routine checkup,True,Recovered,Apollo Hospital
+254,62,Male,Asthma,2023-12-02,2023-12-11,Routine checkup,False,Critical,Global Health Center
+255,76,Male,Asthma,2023-11-12,2023-12-06,Follow-up admission,True,Critical,Global Health Center
+256,43,Other,Hypertension,2023-02-21,2023-03-07,Severe symptoms,True,Improved,Fortis Hospital
+257,84,Female,Hypertension,2023-03-22,2023-04-05,Accident case,False,Recovered,Care Hospital
+258,12,Other,Heart Disease,2023-11-27,2023-11-29,Accident case,True,Critical,Apollo Hospital
+259,5,Female,Hypertension,2023-04-01,2023-05-01,Surgery required,False,Improved,Global Health Center
+260,78,Male,COVID-19,2023-06-02,2023-06-21,Routine checkup,False,Deceased,City Hospital
+261,35,Male,Diabetes,2023-09-16,2023-10-01,Emergency admission,True,Deceased,Care Hospital
+262,44,Female,Heart Disease,2023-04-06,2023-04-07,Accident case,True,Deceased,Apollo Hospital
+263,12,Female,Cancer,2023-09-21,2023-10-02,Severe symptoms,True,Critical,Apollo Hospital
+264,32,Male,COVID-19,2023-06-15,2023-07-15,Referred by doctor,True,Deceased,Care Hospital
+265,75,Other,Heart Disease,2023-06-18,2023-06-28,Follow-up admission,False,Recovered,City Hospital
+266,16,Female,COVID-19,2023-02-01,2023-02-23,Surgery required,False,Recovered,Global Health Center
+267,38,Female,Heart Disease,2023-11-24,2023-12-24,Accident case,True,Critical,Apollo Hospital
+268,78,Female,Hypertension,2023-03-20,2023-04-04,ICU admission,True,Critical,Fortis Hospital
+269,58,Other,Cancer,2023-02-11,2023-02-28,Emergency admission,True,Improved,Global Health Center
+270,65,Male,Heart Disease,2023-10-08,2023-11-06,Surgery required,True,Recovered,Fortis Hospital
+271,88,Male,Cancer,2023-08-15,2023-08-19,ICU admission,True,Deceased,Global Health Center
+272,66,Female,Hypertension,2023-08-21,2023-08-26,Follow-up admission,False,Recovered,Global Health Center
+273,1,Other,Asthma,2023-07-22,2023-07-31,Severe symptoms,True,Deceased,Care Hospital
+274,70,Male,Diabetes,2023-12-25,2023-12-28,ICU admission,True,Recovered,Apollo Hospital
+275,18,Other,Cancer,2023-04-03,2023-04-28,Referred by doctor,False,Deceased,Apollo Hospital
+276,11,Other,Cancer,2023-07-13,2023-07-26,Surgery required,False,Improved,City Hospital
+277,68,Male,Cancer,2023-10-03,2023-10-16,Accident case,True,Improved,Care Hospital
+278,70,Female,Heart Disease,2023-08-26,2023-09-17,Referred by doctor,True,Critical,Apollo Hospital
+279,36,Male,Cancer,2023-06-27,2023-07-02,Severe symptoms,True,Deceased,Fortis Hospital
+280,27,Male,Diabetes,2023-01-09,2023-01-17,Follow-up admission,False,Improved,City Hospital
+281,57,Male,Heart Disease,2023-01-23,2023-02-05,Accident case,True,Critical,Fortis Hospital
+282,74,Female,Heart Disease,2023-05-29,2023-06-06,Emergency admission,True,Recovered,City Hospital
+283,29,Female,COVID-19,2023-12-05,2023-12-22,Routine checkup,True,Critical,Apollo Hospital
+284,7,Female,Cancer,2023-10-12,2023-10-28,Referred by doctor,False,Deceased,Apollo Hospital
+285,49,Male,Heart Disease,2023-03-18,2023-03-28,ICU admission,True,Critical,Care Hospital
+286,60,Male,Heart Disease,2023-12-29,2024-01-03,Referred by doctor,False,Critical,Apollo Hospital
+287,27,Female,Cancer,2023-05-05,2023-05-14,Severe symptoms,False,Recovered,Global Health Center
+288,25,Male,COVID-19,2023-10-02,2023-10-26,Referred by doctor,True,Improved,City Hospital
+289,86,Other,Asthma,2023-10-28,2023-11-21,ICU admission,True,Recovered,Care Hospital
+290,25,Other,Diabetes,2023-01-08,2023-01-15,ICU admission,True,Critical,Apollo Hospital
+291,42,Female,Hypertension,2023-05-03,2023-05-21,ICU admission,False,Recovered,Care Hospital
+292,64,Female,Diabetes,2023-07-04,2023-07-21,ICU admission,False,Critical,Care Hospital
+293,6,Other,Asthma,2023-06-10,2023-06-24,Surgery required,True,Recovered,Fortis Hospital
+294,54,Female,Asthma,2023-10-27,2023-11-15,Accident case,False,Critical,Apollo Hospital
+295,32,Female,Heart Disease,2023-10-19,2023-11-15,Emergency admission,False,Deceased,Apollo Hospital
+296,46,Male,Asthma,2023-08-24,2023-08-30,ICU admission,True,Improved,Fortis Hospital
+297,10,Other,Diabetes,2023-01-18,2023-02-14,Follow-up admission,False,Critical,City Hospital
+298,20,Male,Asthma,2023-02-04,2023-02-27,ICU admission,False,Improved,Fortis Hospital
+299,79,Female,Cancer,2023-11-23,2023-12-15,ICU admission,True,Improved,Fortis Hospital
+300,2,Male,Heart Disease,2023-10-10,2023-10-24,Routine checkup,False,Improved,Fortis Hospital
+301,56,Male,Diabetes,2023-12-24,2024-01-15,Severe symptoms,True,Critical,City Hospital
+302,33,Female,COVID-19,2023-11-14,2023-12-01,Referred by doctor,True,Recovered,Apollo Hospital
+303,32,Other,Asthma,2023-08-24,2023-09-12,Routine checkup,True,Improved,Global Health Center
+304,49,Other,Hypertension,2023-07-27,2023-08-09,Follow-up admission,True,Critical,Global Health Center
+305,56,Other,COVID-19,2023-09-13,2023-10-11,Severe symptoms,True,Critical,City Hospital
+306,73,Female,COVID-19,2023-12-21,2024-01-19,Follow-up admission,True,Recovered,Fortis Hospital
+307,5,Male,COVID-19,2023-10-16,2023-11-07,Follow-up admission,True,Critical,Apollo Hospital
+308,21,Other,Asthma,2023-02-09,2023-02-19,Referred by doctor,False,Deceased,City Hospital
+309,11,Other,Cancer,2023-12-19,2024-01-12,Emergency admission,True,Improved,Apollo Hospital
+310,10,Female,Heart Disease,2023-04-29,2023-05-26,Referred by doctor,False,Improved,Care Hospital
+311,30,Female,Heart Disease,2023-08-19,2023-09-04,Referred by doctor,False,Critical,Fortis Hospital
+312,11,Other,COVID-19,2023-12-05,2023-12-18,Accident case,True,Improved,Care Hospital
+313,82,Male,Cancer,2023-03-20,2023-04-02,Referred by doctor,False,Recovered,Global Health Center
+314,40,Female,COVID-19,2023-02-16,2023-02-17,Routine checkup,True,Critical,Global Health Center
+315,58,Other,Heart Disease,2023-04-06,2023-04-20,Referred by doctor,True,Improved,Global Health Center
+316,12,Other,Heart Disease,2023-07-01,2023-07-19,Emergency admission,False,Improved,Care Hospital
+317,11,Other,Heart Disease,2023-07-31,2023-08-13,Accident case,True,Deceased,City Hospital
+318,39,Female,Hypertension,2023-03-13,2023-03-22,Surgery required,True,Critical,Apollo Hospital
+319,39,Female,Diabetes,2023-05-22,2023-06-05,Emergency admission,False,Critical,Apollo Hospital
+320,26,Female,Diabetes,2023-11-01,2023-11-21,Surgery required,False,Improved,Apollo Hospital
+321,80,Female,COVID-19,2023-06-20,2023-07-17,ICU admission,False,Deceased,Fortis Hospital
+322,42,Other,Cancer,2023-03-11,2023-03-21,Accident case,False,Recovered,City Hospital
+323,38,Other,Cancer,2023-07-23,2023-08-03,ICU admission,True,Recovered,Apollo Hospital
+324,51,Female,Diabetes,2023-05-24,2023-06-20,Accident case,True,Improved,Apollo Hospital
+325,57,Female,Cancer,2023-12-29,2024-01-05,Severe symptoms,False,Deceased,City Hospital
+326,31,Female,Cancer,2023-11-21,2023-12-01,Surgery required,False,Deceased,Global Health Center
+327,62,Other,Hypertension,2023-08-18,2023-09-07,Referred by doctor,True,Recovered,Fortis Hospital
+328,11,Male,Asthma,2023-11-01,2023-11-22,Emergency admission,True,Improved,Fortis Hospital
+329,83,Female,COVID-19,2023-11-27,2023-12-19,Referred by doctor,True,Improved,Global Health Center
+330,66,Other,Heart Disease,2023-05-13,2023-05-21,Accident case,False,Recovered,Apollo Hospital
+331,87,Other,Cancer,2023-08-26,2023-09-20,Surgery required,False,Improved,Apollo Hospital
+332,54,Male,Diabetes,2023-02-23,2023-03-05,Surgery required,False,Recovered,Care Hospital
+333,27,Other,Hypertension,2023-08-22,2023-09-17,Emergency admission,False,Improved,Apollo Hospital
+334,41,Male,COVID-19,2023-12-23,2024-01-07,Follow-up admission,True,Improved,Care Hospital
+335,87,Male,Cancer,2023-11-28,2023-12-02,Accident case,True,Critical,Care Hospital
+336,60,Male,Hypertension,2023-10-14,2023-10-28,Surgery required,True,Deceased,Apollo Hospital
+337,79,Male,Hypertension,2023-01-15,2023-02-08,Referred by doctor,False,Improved,City Hospital
+338,9,Other,Diabetes,2023-04-16,2023-04-25,Surgery required,False,Recovered,City Hospital
+339,34,Other,Hypertension,2023-08-23,2023-08-27,Emergency admission,False,Deceased,Fortis Hospital
+340,46,Female,Heart Disease,2023-02-28,2023-03-12,Surgery required,False,Improved,City Hospital
+341,31,Female,Diabetes,2023-06-10,2023-06-14,Surgery required,False,Critical,Fortis Hospital
+342,77,Male,Heart Disease,2023-07-18,2023-08-01,Referred by doctor,False,Critical,Apollo Hospital
+343,89,Other,Asthma,2023-11-22,2023-12-10,Surgery required,False,Recovered,City Hospital
+344,58,Other,Diabetes,2023-04-06,2023-04-17,Emergency admission,True,Deceased,City Hospital
+345,50,Other,Heart Disease,2023-04-10,2023-05-07,ICU admission,False,Deceased,Apollo Hospital
+346,57,Female,Asthma,2023-12-30,2024-01-26,Severe symptoms,True,Critical,Care Hospital
+347,29,Other,COVID-19,2023-01-17,2023-01-26,Surgery required,False,Deceased,Fortis Hospital
+348,74,Male,COVID-19,2023-09-19,2023-09-23,Emergency admission,True,Deceased,Fortis Hospital
+349,14,Other,Cancer,2023-04-22,2023-05-06,Accident case,False,Improved,Apollo Hospital
+350,12,Female,Diabetes,2023-05-15,2023-05-27,Accident case,True,Recovered,Fortis Hospital
+351,22,Other,Asthma,2023-11-20,2023-12-04,Accident case,True,Improved,Fortis Hospital
+352,36,Other,Heart Disease,2023-06-29,2023-07-17,Surgery required,False,Recovered,Care Hospital
+353,66,Other,Diabetes,2023-10-21,2023-10-30,Surgery required,False,Improved,Care Hospital
+354,90,Male,Asthma,2023-12-02,2023-12-07,Surgery required,False,Critical,Apollo Hospital
+355,74,Other,COVID-19,2023-09-08,2023-09-13,Referred by doctor,False,Deceased,Global Health Center
+356,12,Female,Heart Disease,2023-11-21,2023-12-17,Routine checkup,False,Deceased,Apollo Hospital
+357,1,Other,Diabetes,2023-06-17,2023-07-06,ICU admission,False,Improved,Fortis Hospital
+358,55,Male,Hypertension,2023-07-23,2023-07-30,Routine checkup,False,Recovered,Care Hospital
+359,17,Other,Hypertension,2023-10-08,2023-10-27,Emergency admission,True,Improved,Global Health Center
+360,59,Male,Diabetes,2023-11-17,2023-12-13,Surgery required,False,Deceased,Global Health Center
+361,89,Male,Cancer,2023-08-08,2023-08-15,Routine checkup,True,Recovered,Global Health Center
+362,33,Male,COVID-19,2023-12-02,2023-12-14,Surgery required,True,Deceased,Care Hospital
+363,30,Female,Cancer,2023-12-25,2024-01-19,Severe symptoms,True,Improved,City Hospital
+364,17,Other,Asthma,2023-09-02,2023-09-05,ICU admission,True,Improved,Care Hospital
+365,55,Other,Asthma,2023-03-03,2023-03-31,ICU admission,True,Critical,Apollo Hospital
+366,14,Male,COVID-19,2023-02-15,2023-03-11,Emergency admission,False,Critical,Apollo Hospital
+367,87,Male,Diabetes,2023-03-10,2023-03-31,Follow-up admission,True,Deceased,Care Hospital
+368,20,Female,Heart Disease,2023-04-20,2023-05-11,ICU admission,True,Improved,Global Health Center
+369,16,Other,Cancer,2023-03-13,2023-04-07,Referred by doctor,False,Deceased,Care Hospital
+370,36,Other,Diabetes,2023-03-13,2023-03-21,Accident case,False,Improved,Care Hospital
+371,78,Other,Asthma,2023-04-16,2023-05-03,Referred by doctor,False,Improved,City Hospital
+372,15,Male,Hypertension,2023-09-11,2023-09-24,Severe symptoms,True,Recovered,Care Hospital
+373,73,Female,COVID-19,2023-03-09,2023-03-22,Surgery required,False,Improved,Global Health Center
+374,2,Female,Asthma,2023-10-28,2023-10-31,Follow-up admission,True,Deceased,Fortis Hospital
+375,65,Female,Hypertension,2023-05-27,2023-06-17,Referred by doctor,True,Critical,Care Hospital
+376,11,Other,Asthma,2023-02-12,2023-02-22,Surgery required,False,Deceased,Fortis Hospital
+377,84,Other,Cancer,2023-11-21,2023-12-16,Severe symptoms,False,Deceased,City Hospital
+378,12,Female,Diabetes,2023-01-30,2023-02-07,ICU admission,True,Recovered,City Hospital
+379,18,Other,Diabetes,2023-03-03,2023-03-04,Surgery required,False,Recovered,Fortis Hospital
+380,34,Male,COVID-19,2023-09-22,2023-10-18,Surgery required,False,Improved,Global Health Center
+381,55,Female,Heart Disease,2023-06-21,2023-07-17,Severe symptoms,False,Improved,Apollo Hospital
+382,47,Male,Hypertension,2023-08-22,2023-09-08,Surgery required,False,Critical,Care Hospital
+383,74,Other,Cancer,2023-02-22,2023-03-23,Severe symptoms,True,Improved,Global Health Center
+384,6,Female,COVID-19,2023-01-07,2023-01-15,Referred by doctor,True,Critical,Global Health Center
+385,84,Female,Asthma,2023-10-11,2023-11-06,Emergency admission,True,Deceased,Care Hospital
+386,10,Other,COVID-19,2023-05-19,2023-06-15,Severe symptoms,True,Critical,City Hospital
+387,52,Male,Hypertension,2023-09-22,2023-09-24,Routine checkup,False,Recovered,Global Health Center
+388,2,Female,Asthma,2023-10-11,2023-10-26,Routine checkup,False,Critical,Apollo Hospital
+389,64,Male,Cancer,2023-07-08,2023-07-27,Accident case,True,Improved,Apollo Hospital
+390,70,Female,Cancer,2023-01-13,2023-01-21,Follow-up admission,False,Improved,Apollo Hospital
+391,27,Other,Asthma,2023-06-07,2023-06-11,Referred by doctor,False,Improved,City Hospital
+392,12,Male,Asthma,2023-12-31,2024-01-09,Referred by doctor,False,Deceased,Global Health Center
+393,65,Male,Cancer,2023-10-25,2023-10-29,Referred by doctor,True,Improved,Apollo Hospital
+394,31,Female,COVID-19,2023-12-06,2023-12-11,Emergency admission,False,Recovered,Care Hospital
+395,30,Male,Asthma,2023-08-20,2023-08-29,Surgery required,True,Critical,Global Health Center
+396,60,Female,Hypertension,2023-03-26,2023-04-10,Severe symptoms,False,Critical,Apollo Hospital
+397,34,Male,Diabetes,2023-06-07,2023-06-22,Surgery required,False,Improved,City Hospital
+398,12,Other,Asthma,2023-06-17,2023-06-22,Emergency admission,False,Improved,Care Hospital
+399,23,Male,Hypertension,2023-05-14,2023-06-10,ICU admission,True,Improved,Apollo Hospital
+400,18,Male,Diabetes,2023-02-22,2023-03-20,Follow-up admission,True,Critical,City Hospital
+401,88,Other,Cancer,2023-07-25,2023-08-06,Severe symptoms,False,Improved,Global Health Center
+402,83,Female,Asthma,2023-02-03,2023-02-10,Severe symptoms,False,Improved,Global Health Center
+403,22,Other,Hypertension,2023-08-25,2023-08-27,Referred by doctor,False,Improved,Apollo Hospital
+404,23,Female,Asthma,2023-12-16,2023-12-30,Surgery required,False,Recovered,Apollo Hospital
+405,79,Other,Heart Disease,2023-03-18,2023-03-20,Accident case,False,Deceased,Apollo Hospital
+406,8,Male,COVID-19,2023-10-09,2023-10-25,Referred by doctor,True,Deceased,City Hospital
+407,68,Male,Cancer,2023-11-26,2023-12-25,Follow-up admission,False,Recovered,Apollo Hospital
+408,63,Female,Heart Disease,2023-10-06,2023-11-01,Emergency admission,False,Recovered,City Hospital
+409,77,Male,Diabetes,2023-01-14,2023-01-25,Routine checkup,True,Deceased,Fortis Hospital
+410,75,Male,Asthma,2023-07-03,2023-07-28,Severe symptoms,True,Critical,Care Hospital
+411,8,Male,Heart Disease,2023-10-01,2023-10-28,Referred by doctor,False,Critical,City Hospital
+412,41,Other,Cancer,2023-05-02,2023-05-21,Emergency admission,True,Recovered,Fortis Hospital
+413,73,Male,Hypertension,2023-10-16,2023-10-21,Routine checkup,True,Deceased,Global Health Center
+414,30,Other,Asthma,2023-02-16,2023-02-18,Follow-up admission,False,Improved,Care Hospital
+415,17,Female,Cancer,2023-11-11,2023-11-18,Surgery required,False,Improved,Global Health Center
+416,19,Male,Heart Disease,2023-03-17,2023-04-05,Emergency admission,True,Recovered,Apollo Hospital
+417,44,Female,COVID-19,2023-10-28,2023-11-01,Surgery required,True,Deceased,Apollo Hospital
+418,23,Other,Heart Disease,2023-11-29,2023-12-10,Emergency admission,True,Critical,Apollo Hospital
+419,89,Female,Asthma,2023-06-07,2023-07-01,Surgery required,True,Deceased,Fortis Hospital
+420,78,Female,Heart Disease,2023-01-17,2023-01-23,Accident case,True,Deceased,City Hospital
+421,10,Male,COVID-19,2023-06-19,2023-07-13,Emergency admission,True,Improved,Care Hospital
+422,34,Male,Asthma,2023-08-17,2023-08-18,Severe symptoms,False,Recovered,Global Health Center
+423,50,Female,Cancer,2023-01-01,2023-01-03,Referred by doctor,True,Deceased,Apollo Hospital
+424,70,Female,Diabetes,2023-07-13,2023-07-25,ICU admission,True,Critical,Apollo Hospital
+425,5,Female,Diabetes,2023-02-07,2023-03-05,Emergency admission,False,Improved,Global Health Center
+426,49,Male,Cancer,2023-06-25,2023-07-01,Severe symptoms,True,Recovered,Fortis Hospital
+427,62,Other,Diabetes,2023-11-11,2023-12-10,Referred by doctor,True,Deceased,City Hospital
+428,43,Male,Asthma,2023-01-28,2023-02-01,Referred by doctor,False,Recovered,Care Hospital
+429,7,Female,Heart Disease,2023-05-02,2023-05-06,ICU admission,True,Improved,Care Hospital
+430,12,Female,Cancer,2023-01-02,2023-01-16,ICU admission,True,Improved,Global Health Center
+431,82,Female,Diabetes,2023-04-16,2023-04-22,ICU admission,True,Recovered,Apollo Hospital
+432,85,Female,Diabetes,2023-08-30,2023-09-15,Referred by doctor,True,Recovered,Apollo Hospital
+433,58,Male,COVID-19,2023-07-09,2023-07-15,ICU admission,False,Recovered,City Hospital
+434,8,Male,Cancer,2023-05-18,2023-06-06,Severe symptoms,True,Recovered,Fortis Hospital
+435,76,Male,Heart Disease,2023-07-31,2023-08-25,Follow-up admission,False,Deceased,Fortis Hospital
+436,61,Other,Asthma,2023-12-18,2024-01-15,ICU admission,False,Improved,Apollo Hospital
+437,74,Other,Heart Disease,2023-01-18,2023-02-04,Surgery required,True,Deceased,City Hospital
+438,25,Male,Diabetes,2023-03-27,2023-04-03,Referred by doctor,True,Deceased,City Hospital
+439,77,Female,COVID-19,2023-11-18,2023-11-23,Severe symptoms,True,Deceased,Fortis Hospital
+440,42,Female,Heart Disease,2023-07-23,2023-08-10,ICU admission,True,Deceased,Global Health Center
+441,19,Other,Heart Disease,2023-08-01,2023-08-06,Severe symptoms,True,Improved,Care Hospital
+442,45,Female,COVID-19,2023-10-02,2023-10-31,Referred by doctor,False,Deceased,Global Health Center
+443,52,Male,Heart Disease,2023-03-30,2023-04-08,Referred by doctor,True,Deceased,Care Hospital
+444,7,Other,Hypertension,2023-12-20,2023-12-28,Routine checkup,False,Improved,Care Hospital
+445,36,Female,Cancer,2023-06-05,2023-06-15,Severe symptoms,True,Critical,Care Hospital
+446,42,Female,Cancer,2023-08-15,2023-09-09,Referred by doctor,True,Critical,Apollo Hospital
+447,53,Other,Hypertension,2023-04-19,2023-05-19,Emergency admission,True,Critical,Global Health Center
+448,65,Female,Asthma,2023-06-09,2023-07-02,Follow-up admission,True,Critical,City Hospital
+449,5,Female,Diabetes,2023-01-30,2023-02-07,Emergency admission,True,Recovered,Care Hospital
+450,51,Other,Diabetes,2023-08-26,2023-09-12,Follow-up admission,True,Recovered,Apollo Hospital
+451,23,Female,Heart Disease,2023-11-01,2023-11-16,Emergency admission,False,Critical,Care Hospital
+452,37,Male,Hypertension,2023-12-19,2023-12-22,Follow-up admission,True,Critical,City Hospital
+453,87,Male,COVID-19,2023-11-28,2023-12-06,Referred by doctor,True,Improved,Apollo Hospital
+454,23,Other,Diabetes,2023-03-09,2023-03-30,Accident case,False,Recovered,Care Hospital
+455,49,Female,Hypertension,2023-08-05,2023-09-03,Routine checkup,True,Deceased,Care Hospital
+456,80,Female,Heart Disease,2023-12-13,2023-12-30,Severe symptoms,True,Recovered,Fortis Hospital
+457,78,Female,COVID-19,2023-11-28,2023-12-18,Severe symptoms,False,Improved,Care Hospital
+458,42,Female,COVID-19,2023-05-22,2023-06-12,Routine checkup,True,Critical,Fortis Hospital
+459,8,Other,Hypertension,2023-05-04,2023-06-02,Emergency admission,True,Improved,Apollo Hospital
+460,54,Female,Hypertension,2023-06-01,2023-06-10,Follow-up admission,True,Recovered,City Hospital
+461,82,Female,Cancer,2023-12-18,2024-01-05,Emergency admission,False,Critical,Fortis Hospital
+462,13,Female,Asthma,2023-04-03,2023-04-13,Routine checkup,True,Recovered,Global Health Center
+463,29,Other,COVID-19,2023-04-24,2023-05-06,Referred by doctor,False,Recovered,Care Hospital
+464,60,Male,Hypertension,2023-10-27,2023-11-06,Follow-up admission,True,Deceased,City Hospital
+465,88,Female,Heart Disease,2023-09-14,2023-09-18,Routine checkup,False,Improved,City Hospital
+466,44,Female,Heart Disease,2023-03-12,2023-03-19,ICU admission,True,Recovered,City Hospital
+467,43,Other,Asthma,2023-02-11,2023-02-27,Emergency admission,True,Improved,Apollo Hospital
+468,22,Other,Asthma,2023-05-21,2023-05-28,ICU admission,True,Critical,Fortis Hospital
+469,55,Female,Hypertension,2023-08-11,2023-09-01,ICU admission,False,Improved,Global Health Center
+470,48,Male,COVID-19,2023-10-01,2023-10-08,Accident case,True,Improved,City Hospital
+471,45,Female,Asthma,2023-04-26,2023-05-19,Severe symptoms,False,Recovered,City Hospital
+472,6,Female,COVID-19,2023-02-03,2023-03-02,ICU admission,False,Deceased,City Hospital
+473,63,Female,Asthma,2023-06-25,2023-07-24,Surgery required,False,Improved,City Hospital
+474,17,Male,Cancer,2023-04-25,2023-05-19,Follow-up admission,True,Improved,Care Hospital
+475,5,Female,Cancer,2023-12-31,2024-01-21,Routine checkup,True,Improved,Global Health Center
+476,3,Male,Cancer,2023-12-01,2023-12-28,Severe symptoms,False,Deceased,Apollo Hospital
+477,33,Female,Cancer,2023-03-05,2023-03-23,Surgery required,True,Improved,Care Hospital
+478,13,Other,Heart Disease,2023-08-04,2023-08-26,Routine checkup,True,Deceased,Global Health Center
+479,80,Male,COVID-19,2023-09-19,2023-10-13,Severe symptoms,True,Deceased,City Hospital
+480,34,Other,Asthma,2023-11-08,2023-11-15,Emergency admission,False,Recovered,City Hospital
+481,64,Male,Cancer,2023-01-21,2023-02-08,ICU admission,False,Critical,Global Health Center
+482,12,Male,Heart Disease,2023-01-07,2023-01-29,ICU admission,True,Improved,Fortis Hospital
+483,13,Female,Cancer,2023-02-08,2023-03-04,Accident case,False,Recovered,Care Hospital
+484,13,Male,Diabetes,2023-08-26,2023-08-28,Routine checkup,False,Recovered,Apollo Hospital
+485,6,Male,Asthma,2023-03-01,2023-03-05,Surgery required,False,Recovered,Apollo Hospital
+486,12,Female,COVID-19,2023-11-15,2023-11-24,Surgery required,True,Deceased,Apollo Hospital
+487,50,Other,Hypertension,2023-08-22,2023-08-31,Referred by doctor,True,Improved,City Hospital
+488,8,Male,Diabetes,2023-12-23,2024-01-16,Referred by doctor,False,Deceased,City Hospital
+489,46,Other,Diabetes,2023-11-09,2023-11-22,Surgery required,False,Deceased,Global Health Center
+490,6,Male,COVID-19,2023-07-30,2023-08-14,Emergency admission,True,Critical,Care Hospital
+491,89,Other,Heart Disease,2023-09-23,2023-10-10,Severe symptoms,False,Critical,Apollo Hospital
+492,87,Other,Hypertension,2023-06-27,2023-07-19,Surgery required,True,Improved,City Hospital
+493,61,Female,Asthma,2023-09-16,2023-10-14,Severe symptoms,False,Recovered,City Hospital
+494,7,Other,Asthma,2023-06-19,2023-06-28,Referred by doctor,False,Critical,Global Health Center
+495,74,Female,Diabetes,2023-08-24,2023-09-08,ICU admission,False,Recovered,Global Health Center
+496,84,Male,Diabetes,2023-09-12,2023-10-06,Referred by doctor,False,Improved,Fortis Hospital
+497,12,Other,Heart Disease,2023-10-09,2023-10-10,Routine checkup,True,Deceased,Care Hospital
+498,7,Male,Hypertension,2023-07-06,2023-08-02,Emergency admission,False,Recovered,Apollo Hospital
+499,85,Male,Diabetes,2023-02-28,2023-03-04,Emergency admission,False,Recovered,Fortis Hospital
+500,90,Male,Diabetes,2023-09-25,2023-10-07,Surgery required,False,Critical,Apollo Hospital
+501,79,Male,Asthma,2023-02-24,2023-03-05,Severe symptoms,False,Critical,Apollo Hospital
+502,44,Male,Hypertension,2023-04-08,2023-05-01,Follow-up admission,True,Deceased,Apollo Hospital
+503,65,Male,Hypertension,2023-12-04,2023-12-23,Follow-up admission,True,Deceased,Fortis Hospital
+504,66,Male,Cancer,2023-09-05,2023-10-05,Surgery required,True,Improved,Apollo Hospital
+505,78,Female,Heart Disease,2023-12-03,2023-12-23,Referred by doctor,False,Critical,Care Hospital
+506,38,Female,Asthma,2023-07-23,2023-08-03,Surgery required,False,Recovered,Fortis Hospital
+507,71,Other,Asthma,2023-06-10,2023-07-03,Accident case,True,Recovered,Care Hospital
+508,84,Male,Heart Disease,2023-12-11,2023-12-16,Emergency admission,True,Recovered,Fortis Hospital
+509,74,Other,Cancer,2023-09-03,2023-09-22,Referred by doctor,False,Deceased,Global Health Center
+510,4,Female,Asthma,2023-09-25,2023-09-29,Follow-up admission,True,Critical,Care Hospital
+511,88,Female,Asthma,2023-03-24,2023-04-03,Follow-up admission,False,Critical,Fortis Hospital
+512,58,Male,Heart Disease,2023-01-17,2023-01-29,Accident case,False,Critical,Fortis Hospital
+513,89,Other,Diabetes,2023-12-23,2024-01-02,Referred by doctor,False,Deceased,Care Hospital
+514,2,Other,COVID-19,2023-10-10,2023-10-12,Accident case,False,Critical,Care Hospital
+515,78,Male,Cancer,2023-10-29,2023-11-16,Accident case,False,Deceased,City Hospital
+516,24,Male,Cancer,2023-12-16,2023-12-19,Severe symptoms,False,Improved,Apollo Hospital
+517,34,Male,Asthma,2023-05-23,2023-06-10,Routine checkup,True,Recovered,Apollo Hospital
+518,20,Male,Asthma,2023-12-30,2024-01-29,Emergency admission,True,Recovered,Apollo Hospital
+519,46,Male,Cancer,2023-10-21,2023-11-08,Emergency admission,True,Critical,Fortis Hospital
+520,65,Male,Hypertension,2023-02-04,2023-03-02,Referred by doctor,True,Recovered,City Hospital
+521,43,Female,COVID-19,2023-04-20,2023-05-12,Routine checkup,True,Deceased,Fortis Hospital
+522,15,Other,COVID-19,2023-11-29,2023-11-30,ICU admission,True,Critical,Global Health Center
+523,42,Female,Diabetes,2023-12-16,2024-01-14,Referred by doctor,False,Recovered,Global Health Center
+524,48,Other,Heart Disease,2023-09-22,2023-10-19,ICU admission,False,Improved,Care Hospital
+525,42,Other,Diabetes,2023-11-30,2023-12-07,Severe symptoms,True,Improved,Global Health Center
+526,81,Male,Cancer,2023-04-18,2023-05-10,Referred by doctor,True,Critical,Fortis Hospital
+527,56,Other,Diabetes,2023-12-26,2024-01-24,Surgery required,True,Deceased,Care Hospital
+528,10,Male,Asthma,2023-01-20,2023-01-23,Routine checkup,True,Critical,Care Hospital
+529,58,Other,Hypertension,2023-07-28,2023-08-10,Referred by doctor,False,Improved,Apollo Hospital
+530,69,Male,Cancer,2023-12-11,2023-12-15,Severe symptoms,True,Improved,Care Hospital
+531,38,Other,COVID-19,2023-09-15,2023-09-19,Severe symptoms,False,Deceased,Apollo Hospital
+532,85,Male,Hypertension,2023-07-22,2023-08-18,Surgery required,True,Critical,Apollo Hospital
+533,82,Male,COVID-19,2023-10-07,2023-10-17,Emergency admission,True,Critical,Global Health Center
+534,74,Other,Hypertension,2023-01-22,2023-01-23,Severe symptoms,False,Critical,Care Hospital
+535,83,Other,Asthma,2023-04-19,2023-05-03,Surgery required,True,Critical,Fortis Hospital
+536,15,Male,Cancer,2023-05-10,2023-05-17,Follow-up admission,False,Improved,Care Hospital
+537,33,Male,Asthma,2023-12-10,2023-12-13,ICU admission,False,Recovered,City Hospital
+538,31,Male,COVID-19,2023-12-10,2023-12-31,Severe symptoms,True,Recovered,Apollo Hospital
+539,79,Other,COVID-19,2023-08-19,2023-08-30,Surgery required,False,Recovered,Apollo Hospital
+540,41,Male,Asthma,2023-03-28,2023-03-29,Referred by doctor,False,Recovered,City Hospital
+541,43,Female,Hypertension,2023-12-14,2024-01-07,ICU admission,False,Recovered,Apollo Hospital
+542,23,Other,Heart Disease,2023-10-10,2023-10-14,Severe symptoms,False,Critical,Fortis Hospital
+543,81,Male,Cancer,2023-04-11,2023-04-20,Severe symptoms,True,Improved,Fortis Hospital
+544,76,Male,Diabetes,2023-10-24,2023-11-06,Routine checkup,False,Critical,Care Hospital
+545,76,Other,COVID-19,2023-07-20,2023-07-28,Surgery required,False,Improved,Apollo Hospital
+546,2,Other,Asthma,2023-07-06,2023-07-23,Surgery required,True,Deceased,City Hospital
+547,73,Other,Asthma,2023-04-02,2023-04-21,ICU admission,False,Improved,City Hospital
+548,9,Female,COVID-19,2023-09-07,2023-09-15,Accident case,True,Critical,Fortis Hospital
+549,61,Female,Diabetes,2023-07-04,2023-07-17,Follow-up admission,False,Improved,Fortis Hospital
+550,36,Other,COVID-19,2023-11-21,2023-12-18,Surgery required,False,Deceased,Care Hospital
+551,10,Other,COVID-19,2023-10-28,2023-11-18,Referred by doctor,True,Deceased,Care Hospital
+552,62,Other,Diabetes,2023-06-26,2023-07-12,Surgery required,False,Critical,City Hospital
+553,83,Female,Asthma,2023-02-09,2023-02-26,Surgery required,True,Critical,Care Hospital
+554,16,Other,Asthma,2023-11-05,2023-11-28,Referred by doctor,False,Improved,Apollo Hospital
+555,62,Male,Heart Disease,2023-12-12,2023-12-28,Surgery required,False,Improved,City Hospital
+556,74,Other,Asthma,2023-01-23,2023-01-28,Surgery required,True,Critical,Global Health Center
+557,24,Other,Hypertension,2023-03-27,2023-04-05,Follow-up admission,False,Improved,City Hospital
+558,61,Female,Asthma,2023-08-18,2023-09-07,Accident case,False,Critical,Fortis Hospital
+559,85,Other,COVID-19,2023-04-04,2023-04-24,Surgery required,False,Deceased,Fortis Hospital
+560,30,Female,Hypertension,2023-10-30,2023-11-02,Surgery required,True,Improved,City Hospital
+561,65,Other,Hypertension,2023-09-25,2023-10-23,Surgery required,True,Critical,Apollo Hospital
+562,5,Other,Heart Disease,2023-11-11,2023-12-01,Severe symptoms,True,Deceased,City Hospital
+563,1,Other,Cancer,2023-11-05,2023-11-23,Referred by doctor,False,Recovered,Global Health Center
+564,55,Male,Hypertension,2023-12-24,2024-01-10,Referred by doctor,False,Improved,Apollo Hospital
+565,62,Male,Diabetes,2023-03-10,2023-03-19,Routine checkup,False,Recovered,City Hospital
+566,1,Other,Heart Disease,2023-01-03,2023-01-26,Severe symptoms,True,Deceased,City Hospital
+567,41,Female,COVID-19,2023-12-19,2024-01-14,Severe symptoms,True,Deceased,Fortis Hospital
+568,69,Female,Heart Disease,2023-05-10,2023-05-19,Emergency admission,False,Deceased,City Hospital
+569,72,Female,Asthma,2023-07-31,2023-08-18,Emergency admission,False,Recovered,Care Hospital
+570,51,Other,Asthma,2023-10-23,2023-11-04,Severe symptoms,True,Deceased,City Hospital
+571,66,Female,COVID-19,2023-02-21,2023-02-28,Follow-up admission,True,Deceased,Global Health Center
+572,19,Female,Heart Disease,2023-02-16,2023-03-15,Referred by doctor,True,Improved,Care Hospital
+573,11,Other,Diabetes,2023-04-24,2023-05-06,Referred by doctor,False,Recovered,Fortis Hospital
+574,23,Other,Hypertension,2023-01-30,2023-02-24,ICU admission,True,Critical,Fortis Hospital
+575,5,Other,Heart Disease,2023-05-27,2023-06-03,Accident case,True,Improved,Care Hospital
+576,1,Male,Diabetes,2023-05-03,2023-05-24,Routine checkup,False,Recovered,Apollo Hospital
+577,26,Other,Diabetes,2023-07-27,2023-08-15,Severe symptoms,True,Recovered,Fortis Hospital
+578,45,Female,Asthma,2023-10-26,2023-11-07,Accident case,False,Deceased,Fortis Hospital
+579,23,Female,Heart Disease,2023-01-03,2023-01-12,Severe symptoms,True,Recovered,Care Hospital
+580,66,Female,Heart Disease,2023-03-01,2023-03-27,Routine checkup,False,Deceased,Fortis Hospital
+581,32,Female,Hypertension,2023-09-05,2023-09-30,ICU admission,True,Deceased,Global Health Center
+582,49,Other,Asthma,2023-05-13,2023-05-16,Accident case,False,Deceased,Care Hospital
+583,2,Other,COVID-19,2023-09-22,2023-10-10,Accident case,False,Improved,Apollo Hospital
+584,44,Male,Heart Disease,2023-12-11,2024-01-04,Surgery required,False,Recovered,Care Hospital
+585,74,Female,Asthma,2023-04-22,2023-05-21,Accident case,False,Critical,City Hospital
+586,34,Male,Asthma,2023-05-04,2023-06-01,Accident case,True,Recovered,City Hospital
+587,11,Other,Cancer,2023-02-24,2023-02-28,ICU admission,True,Improved,Apollo Hospital
+588,41,Female,Heart Disease,2023-07-10,2023-07-30,Routine checkup,False,Critical,Fortis Hospital
+589,29,Other,Asthma,2023-05-24,2023-06-06,Follow-up admission,False,Deceased,Fortis Hospital
+590,45,Female,Cancer,2023-01-17,2023-02-03,Surgery required,False,Improved,Fortis Hospital
+591,89,Male,Diabetes,2023-08-24,2023-09-04,Accident case,False,Improved,Care Hospital
+592,34,Male,Heart Disease,2023-07-05,2023-07-25,Routine checkup,True,Recovered,Apollo Hospital
+593,47,Male,Hypertension,2023-11-10,2023-11-21,Referred by doctor,True,Deceased,Care Hospital
+594,52,Female,Hypertension,2023-07-06,2023-08-03,Surgery required,True,Critical,Global Health Center
+595,31,Other,Hypertension,2023-05-19,2023-06-14,Referred by doctor,True,Critical,City Hospital
+596,2,Male,Hypertension,2023-08-31,2023-09-26,ICU admission,True,Recovered,Apollo Hospital
+597,72,Other,Diabetes,2023-06-03,2023-06-12,Referred by doctor,True,Critical,Global Health Center
+598,33,Female,Cancer,2023-04-21,2023-05-18,Severe symptoms,False,Recovered,Care Hospital
+599,72,Other,COVID-19,2023-07-04,2023-07-16,Emergency admission,True,Deceased,Global Health Center
+600,87,Other,Asthma,2023-06-29,2023-07-27,Surgery required,False,Recovered,Care Hospital
+601,63,Other,Hypertension,2023-12-11,2023-12-28,Severe symptoms,False,Recovered,Apollo Hospital
+602,22,Other,COVID-19,2023-11-20,2023-11-25,Referred by doctor,False,Improved,Global Health Center
+603,30,Female,COVID-19,2023-03-24,2023-04-04,Routine checkup,False,Deceased,Care Hospital
+604,47,Other,Heart Disease,2023-08-16,2023-09-10,ICU admission,False,Critical,City Hospital
+605,31,Other,COVID-19,2023-01-12,2023-01-17,Severe symptoms,True,Critical,Apollo Hospital
+606,9,Female,Heart Disease,2023-02-22,2023-02-26,Follow-up admission,True,Deceased,Fortis Hospital
+607,34,Other,Asthma,2023-02-12,2023-02-16,Severe symptoms,False,Recovered,City Hospital
+608,37,Female,Cancer,2023-05-07,2023-05-31,Surgery required,True,Critical,Global Health Center
+609,46,Female,Hypertension,2023-01-18,2023-02-09,ICU admission,False,Deceased,City Hospital
+610,23,Other,Heart Disease,2023-12-24,2024-01-11,ICU admission,False,Recovered,Care Hospital
+611,30,Male,Hypertension,2023-09-04,2023-09-22,Routine checkup,False,Deceased,Care Hospital
+612,2,Male,Heart Disease,2023-03-21,2023-03-31,Surgery required,False,Recovered,Apollo Hospital
+613,89,Female,Hypertension,2023-10-01,2023-10-02,Routine checkup,True,Deceased,Care Hospital
+614,1,Other,COVID-19,2023-11-02,2023-11-10,Accident case,False,Deceased,Apollo Hospital
+615,83,Female,Hypertension,2023-05-08,2023-05-14,Accident case,False,Improved,Apollo Hospital
+616,67,Other,Cancer,2023-11-17,2023-11-25,Routine checkup,False,Recovered,Apollo Hospital
+617,9,Male,Asthma,2023-04-07,2023-05-05,Routine checkup,True,Deceased,Fortis Hospital
+618,90,Other,Hypertension,2023-08-20,2023-08-29,Accident case,False,Improved,City Hospital
+619,3,Male,Diabetes,2023-01-26,2023-02-13,Routine checkup,False,Critical,Apollo Hospital
+620,12,Male,Diabetes,2023-01-05,2023-01-13,ICU admission,True,Recovered,Apollo Hospital
+621,64,Female,Hypertension,2023-06-09,2023-07-05,Follow-up admission,False,Improved,City Hospital
+622,51,Male,Heart Disease,2023-01-29,2023-02-07,ICU admission,True,Critical,Care Hospital
+623,2,Male,Cancer,2023-07-15,2023-08-11,Accident case,False,Deceased,City Hospital
+624,59,Other,Diabetes,2023-01-18,2023-01-25,Accident case,False,Deceased,Care Hospital
+625,81,Other,Diabetes,2023-06-15,2023-06-21,Severe symptoms,False,Deceased,Care Hospital
+626,7,Other,Asthma,2023-04-12,2023-04-24,Severe symptoms,True,Deceased,Care Hospital
+627,36,Other,Diabetes,2023-01-08,2023-01-14,Referred by doctor,True,Improved,Global Health Center
+628,89,Female,Cancer,2023-10-25,2023-11-20,Surgery required,False,Improved,City Hospital
+629,12,Other,Heart Disease,2023-03-22,2023-04-07,Emergency admission,True,Improved,Care Hospital
+630,90,Other,Diabetes,2023-11-27,2023-12-02,Surgery required,False,Critical,Care Hospital
+631,83,Female,Hypertension,2023-10-13,2023-11-08,Accident case,True,Deceased,Care Hospital
+632,6,Female,Cancer,2023-03-10,2023-03-19,ICU admission,False,Deceased,City Hospital
+633,70,Female,COVID-19,2023-10-18,2023-10-24,ICU admission,False,Critical,Global Health Center
+634,58,Female,COVID-19,2023-09-29,2023-10-04,Emergency admission,False,Improved,Fortis Hospital
+635,24,Male,Heart Disease,2023-07-14,2023-08-07,Emergency admission,True,Recovered,Global Health Center
+636,50,Male,Heart Disease,2023-12-04,2023-12-22,ICU admission,True,Recovered,Care Hospital
+637,42,Male,Diabetes,2023-07-29,2023-08-19,Severe symptoms,True,Critical,City Hospital
+638,14,Female,Asthma,2023-01-17,2023-01-24,Severe symptoms,True,Deceased,Apollo Hospital
+639,90,Other,COVID-19,2023-09-27,2023-10-17,Follow-up admission,False,Critical,Fortis Hospital
+640,27,Other,Hypertension,2023-02-06,2023-02-07,Severe symptoms,False,Improved,Care Hospital
+641,54,Female,Cancer,2023-10-13,2023-11-06,Follow-up admission,False,Improved,Global Health Center
+642,28,Other,Diabetes,2023-06-05,2023-06-08,Severe symptoms,True,Deceased,City Hospital
+643,85,Male,Heart Disease,2023-04-09,2023-04-26,Surgery required,False,Improved,Fortis Hospital
+644,59,Other,Cancer,2023-07-03,2023-07-25,Referred by doctor,True,Critical,City Hospital
+645,65,Female,Cancer,2023-10-09,2023-10-22,Surgery required,False,Recovered,Care Hospital
+646,48,Female,Cancer,2023-10-09,2023-10-20,Referred by doctor,False,Critical,Fortis Hospital
+647,49,Other,Cancer,2023-10-07,2023-10-14,Routine checkup,False,Deceased,Apollo Hospital
+648,5,Female,Heart Disease,2023-07-23,2023-07-24,Follow-up admission,True,Recovered,Global Health Center
+649,28,Female,Diabetes,2023-06-03,2023-06-11,Routine checkup,True,Improved,Global Health Center
+650,20,Male,COVID-19,2023-08-24,2023-09-05,Emergency admission,True,Critical,Care Hospital
+651,74,Female,Heart Disease,2023-06-03,2023-06-06,Accident case,True,Recovered,Apollo Hospital
+652,89,Other,Heart Disease,2023-03-30,2023-04-15,Severe symptoms,False,Improved,Fortis Hospital
+653,8,Female,COVID-19,2023-07-15,2023-07-18,Referred by doctor,False,Improved,City Hospital
+654,78,Male,Cancer,2023-12-01,2023-12-29,Referred by doctor,True,Recovered,Fortis Hospital
+655,70,Other,Asthma,2023-01-22,2023-02-02,Emergency admission,True,Critical,Global Health Center
+656,51,Female,Heart Disease,2023-12-11,2024-01-04,Severe symptoms,True,Deceased,Care Hospital
+657,17,Female,Diabetes,2023-07-21,2023-07-26,ICU admission,True,Deceased,Care Hospital
+658,65,Female,Cancer,2023-02-13,2023-02-26,Surgery required,True,Deceased,Fortis Hospital
+659,51,Other,Heart Disease,2023-04-12,2023-04-28,Accident case,True,Critical,Global Health Center
+660,56,Female,Cancer,2023-05-17,2023-06-11,Severe symptoms,True,Deceased,Apollo Hospital
+661,25,Female,COVID-19,2023-07-07,2023-07-19,Follow-up admission,False,Critical,Care Hospital
+662,57,Other,Asthma,2023-11-12,2023-12-09,ICU admission,True,Critical,City Hospital
+663,20,Other,Diabetes,2023-12-17,2023-12-29,Severe symptoms,True,Critical,Fortis Hospital
+664,37,Male,COVID-19,2023-03-17,2023-04-14,Severe symptoms,False,Deceased,Apollo Hospital
+665,27,Other,Heart Disease,2023-01-12,2023-01-23,Accident case,True,Recovered,Fortis Hospital
+666,19,Other,Cancer,2023-09-05,2023-09-25,Follow-up admission,False,Improved,Care Hospital
+667,37,Male,Cancer,2023-03-29,2023-03-31,Routine checkup,True,Deceased,Global Health Center
+668,85,Female,Cancer,2023-02-04,2023-02-17,Emergency admission,True,Improved,Care Hospital
+669,30,Female,Heart Disease,2023-11-29,2023-12-12,Severe symptoms,False,Deceased,Fortis Hospital
+670,24,Male,Heart Disease,2023-09-30,2023-10-03,ICU admission,True,Improved,City Hospital
+671,43,Female,Hypertension,2023-09-29,2023-10-09,Surgery required,True,Recovered,Care Hospital
+672,39,Male,Heart Disease,2023-07-01,2023-07-22,Routine checkup,True,Recovered,Apollo Hospital
+673,36,Male,Asthma,2023-01-16,2023-02-03,Emergency admission,False,Critical,Global Health Center
+674,87,Other,Cancer,2023-07-15,2023-08-01,Accident case,False,Critical,Fortis Hospital
+675,40,Other,COVID-19,2023-03-20,2023-04-03,ICU admission,True,Critical,City Hospital
+676,88,Male,Asthma,2023-10-25,2023-11-12,Routine checkup,True,Deceased,City Hospital
+677,73,Male,COVID-19,2023-12-02,2024-01-01,Severe symptoms,True,Critical,Care Hospital
+678,4,Female,Hypertension,2023-03-16,2023-04-09,Referred by doctor,False,Deceased,Care Hospital
+679,25,Male,Asthma,2023-03-19,2023-04-13,Surgery required,True,Recovered,Fortis Hospital
+680,30,Other,Asthma,2023-10-18,2023-11-07,Accident case,True,Recovered,Global Health Center
+681,62,Male,Heart Disease,2023-12-19,2024-01-13,ICU admission,False,Critical,Apollo Hospital
+682,18,Male,Asthma,2023-09-09,2023-09-25,Accident case,True,Deceased,Global Health Center
+683,29,Other,Cancer,2023-05-19,2023-06-02,Accident case,True,Improved,City Hospital
+684,79,Female,Cancer,2023-08-13,2023-09-10,Emergency admission,False,Critical,Apollo Hospital
+685,6,Other,Cancer,2023-07-27,2023-08-21,Referred by doctor,False,Deceased,Fortis Hospital
+686,69,Other,Cancer,2023-10-20,2023-11-09,Follow-up admission,True,Deceased,Apollo Hospital
+687,32,Other,Heart Disease,2023-01-22,2023-02-20,Referred by doctor,True,Deceased,Fortis Hospital
+688,25,Female,Hypertension,2023-11-19,2023-11-21,Referred by doctor,False,Recovered,Apollo Hospital
+689,38,Other,Diabetes,2023-03-27,2023-04-10,Surgery required,False,Deceased,Global Health Center
+690,24,Other,Cancer,2023-09-14,2023-09-18,Surgery required,False,Deceased,Care Hospital
+691,23,Female,Heart Disease,2023-08-19,2023-08-20,Accident case,False,Improved,Care Hospital
+692,84,Other,Asthma,2023-06-15,2023-07-08,Severe symptoms,True,Improved,Apollo Hospital
+693,11,Other,Cancer,2023-11-21,2023-12-03,Referred by doctor,True,Deceased,Fortis Hospital
+694,22,Female,Heart Disease,2023-07-14,2023-07-16,Surgery required,True,Critical,City Hospital
+695,54,Female,COVID-19,2023-12-31,2024-01-02,ICU admission,False,Critical,Global Health Center
+696,1,Other,COVID-19,2023-03-09,2023-03-16,Follow-up admission,False,Deceased,Apollo Hospital
+697,1,Other,Hypertension,2023-10-06,2023-11-01,Accident case,True,Deceased,Apollo Hospital
+698,11,Other,Heart Disease,2023-07-29,2023-08-13,Follow-up admission,True,Recovered,Fortis Hospital
+699,27,Male,Asthma,2023-11-18,2023-12-06,Surgery required,True,Recovered,Global Health Center
+700,5,Other,Heart Disease,2023-03-16,2023-04-13,Routine checkup,False,Improved,Global Health Center
+701,23,Male,Cancer,2023-02-25,2023-03-11,Routine checkup,True,Deceased,Fortis Hospital
+702,5,Male,COVID-19,2023-07-04,2023-08-03,Emergency admission,False,Deceased,Global Health Center
+703,71,Male,COVID-19,2023-08-07,2023-09-03,ICU admission,True,Improved,Care Hospital
+704,53,Other,Asthma,2023-06-18,2023-07-05,Accident case,True,Improved,Fortis Hospital
+705,12,Female,Cancer,2023-11-19,2023-12-06,Routine checkup,False,Recovered,Care Hospital
+706,80,Female,Asthma,2023-09-27,2023-10-16,ICU admission,False,Deceased,City Hospital
+707,38,Male,Diabetes,2023-11-09,2023-11-17,Severe symptoms,True,Deceased,Global Health Center
+708,79,Female,Hypertension,2023-04-17,2023-05-13,Follow-up admission,False,Recovered,Fortis Hospital
+709,2,Other,Asthma,2023-11-23,2023-11-30,Routine checkup,False,Improved,Care Hospital
+710,71,Female,Diabetes,2023-06-03,2023-06-20,Severe symptoms,False,Recovered,Apollo Hospital
+711,4,Male,Asthma,2023-10-19,2023-11-08,Emergency admission,False,Deceased,Apollo Hospital
+712,18,Female,Asthma,2023-01-19,2023-02-09,ICU admission,False,Deceased,Apollo Hospital
+713,67,Female,Heart Disease,2023-01-29,2023-02-25,Emergency admission,True,Critical,Fortis Hospital
+714,46,Male,Asthma,2023-12-17,2023-12-28,Routine checkup,True,Recovered,Apollo Hospital
+715,22,Other,Heart Disease,2023-11-17,2023-12-05,Referred by doctor,True,Improved,Care Hospital
+716,41,Other,Diabetes,2023-12-28,2024-01-25,Routine checkup,False,Improved,Apollo Hospital
+717,58,Female,Asthma,2023-05-02,2023-05-14,Routine checkup,True,Improved,Care Hospital
+718,26,Male,Hypertension,2023-01-20,2023-02-14,Follow-up admission,False,Critical,City Hospital
+719,62,Other,Heart Disease,2023-06-24,2023-07-24,Routine checkup,False,Critical,Global Health Center
+720,17,Male,Cancer,2023-09-22,2023-10-14,Follow-up admission,False,Deceased,Fortis Hospital
+721,40,Male,Cancer,2023-03-01,2023-03-02,Severe symptoms,False,Deceased,Global Health Center
+722,85,Other,COVID-19,2023-02-22,2023-03-11,Follow-up admission,False,Critical,Care Hospital
+723,37,Female,Heart Disease,2023-04-13,2023-04-20,Emergency admission,False,Improved,Care Hospital
+724,36,Male,Diabetes,2023-03-18,2023-03-24,Severe symptoms,True,Recovered,Fortis Hospital
+725,19,Other,COVID-19,2023-06-13,2023-06-22,Accident case,True,Improved,Care Hospital
+726,44,Other,Hypertension,2023-11-10,2023-12-09,Follow-up admission,True,Improved,Apollo Hospital
+727,14,Female,Diabetes,2023-12-12,2023-12-14,Severe symptoms,False,Deceased,City Hospital
+728,76,Other,Cancer,2023-12-27,2024-01-16,ICU admission,False,Recovered,Care Hospital
+729,86,Other,Diabetes,2023-04-12,2023-05-05,ICU admission,True,Improved,Apollo Hospital
+730,40,Other,Cancer,2023-02-19,2023-03-06,ICU admission,False,Critical,City Hospital
+731,79,Female,COVID-19,2023-03-15,2023-04-12,Referred by doctor,True,Recovered,Care Hospital
+732,4,Male,Hypertension,2023-08-21,2023-09-06,Severe symptoms,False,Deceased,Apollo Hospital
+733,45,Other,Heart Disease,2023-03-29,2023-04-08,Surgery required,True,Deceased,Global Health Center
+734,84,Male,COVID-19,2023-06-16,2023-07-04,ICU admission,False,Deceased,City Hospital
+735,71,Male,Hypertension,2023-11-14,2023-11-22,Referred by doctor,True,Recovered,City Hospital
+736,56,Female,Heart Disease,2023-12-22,2024-01-10,Emergency admission,True,Critical,Global Health Center
+737,63,Male,Heart Disease,2023-12-31,2024-01-19,ICU admission,False,Improved,Apollo Hospital
+738,52,Male,Heart Disease,2023-04-01,2023-04-11,Severe symptoms,False,Recovered,Apollo Hospital
+739,8,Male,Asthma,2023-11-27,2023-12-19,Surgery required,True,Critical,City Hospital
+740,38,Female,Heart Disease,2023-08-20,2023-09-07,ICU admission,True,Critical,Care Hospital
+741,87,Female,Hypertension,2023-06-03,2023-06-22,Emergency admission,True,Improved,Fortis Hospital
+742,17,Female,Diabetes,2023-09-19,2023-10-02,Emergency admission,True,Improved,Fortis Hospital
+743,37,Male,Asthma,2023-07-03,2023-07-07,Referred by doctor,False,Recovered,Apollo Hospital
+744,56,Other,Asthma,2023-07-27,2023-08-09,Surgery required,False,Critical,City Hospital
+745,47,Female,Asthma,2023-10-12,2023-10-25,Routine checkup,True,Critical,Global Health Center
+746,3,Male,Cancer,2023-02-06,2023-02-27,ICU admission,False,Critical,Global Health Center
+747,54,Female,Cancer,2023-03-12,2023-04-02,Referred by doctor,True,Deceased,Fortis Hospital
+748,58,Female,COVID-19,2023-08-06,2023-08-24,Accident case,True,Deceased,Fortis Hospital
+749,64,Other,Asthma,2023-01-04,2023-01-23,Routine checkup,False,Recovered,Global Health Center
+750,62,Other,COVID-19,2023-01-20,2023-02-08,Severe symptoms,False,Improved,City Hospital
+751,36,Female,Heart Disease,2023-09-27,2023-10-25,Severe symptoms,True,Critical,Apollo Hospital
+752,85,Other,Diabetes,2023-11-19,2023-12-13,Routine checkup,True,Recovered,Fortis Hospital
+753,59,Other,Hypertension,2023-01-06,2023-01-22,Emergency admission,False,Recovered,Care Hospital
+754,5,Other,Heart Disease,2023-05-29,2023-06-04,Routine checkup,False,Improved,Apollo Hospital
+755,74,Male,Cancer,2023-10-24,2023-10-30,Routine checkup,True,Recovered,Apollo Hospital
+756,65,Male,COVID-19,2023-02-12,2023-02-17,Routine checkup,True,Recovered,Care Hospital
+757,15,Other,Asthma,2023-05-12,2023-05-13,Surgery required,False,Recovered,City Hospital
+758,90,Male,Hypertension,2023-05-14,2023-06-09,Surgery required,True,Recovered,Global Health Center
+759,20,Female,Hypertension,2023-03-16,2023-04-05,Referred by doctor,True,Deceased,City Hospital
+760,45,Male,Cancer,2023-04-18,2023-05-07,Routine checkup,True,Improved,City Hospital
+761,61,Female,Hypertension,2023-08-26,2023-09-08,Accident case,False,Deceased,Apollo Hospital
+762,68,Female,Diabetes,2023-05-15,2023-05-20,Routine checkup,False,Deceased,Care Hospital
+763,6,Male,Heart Disease,2023-09-29,2023-10-21,Emergency admission,False,Recovered,Care Hospital
+764,13,Female,Cancer,2023-05-19,2023-05-28,Referred by doctor,False,Critical,Fortis Hospital
+765,44,Other,Cancer,2023-04-10,2023-04-27,Surgery required,False,Improved,Global Health Center
+766,53,Male,Heart Disease,2023-02-04,2023-02-05,Severe symptoms,False,Recovered,City Hospital
+767,25,Male,Diabetes,2023-05-26,2023-06-04,Severe symptoms,True,Critical,Fortis Hospital
+768,16,Male,Heart Disease,2023-11-23,2023-11-27,Surgery required,False,Critical,Global Health Center
+769,33,Female,Hypertension,2023-12-23,2023-12-29,Severe symptoms,False,Recovered,Apollo Hospital
+770,86,Female,COVID-19,2023-12-21,2024-01-19,Surgery required,True,Recovered,Global Health Center
+771,43,Male,COVID-19,2023-07-15,2023-07-28,Routine checkup,True,Deceased,Global Health Center
+772,26,Other,Hypertension,2023-09-09,2023-10-09,Surgery required,False,Improved,City Hospital
+773,56,Male,Heart Disease,2023-10-04,2023-10-29,Severe symptoms,False,Recovered,Global Health Center
+774,10,Other,Cancer,2023-01-18,2023-01-21,Routine checkup,False,Improved,Apollo Hospital
+775,82,Male,Diabetes,2023-03-18,2023-04-08,Referred by doctor,False,Critical,Care Hospital
+776,1,Other,Cancer,2023-07-20,2023-08-08,ICU admission,False,Deceased,Apollo Hospital
+777,29,Male,Hypertension,2023-02-05,2023-02-23,ICU admission,True,Recovered,Care Hospital
+778,52,Male,Cancer,2023-12-16,2023-12-26,Severe symptoms,False,Recovered,Global Health Center
+779,38,Other,Asthma,2023-08-24,2023-09-18,Surgery required,True,Deceased,City Hospital
+780,50,Male,Cancer,2023-06-03,2023-06-26,Emergency admission,False,Improved,Apollo Hospital
+781,5,Male,Diabetes,2023-04-08,2023-04-13,Accident case,False,Deceased,Global Health Center
+782,40,Female,Heart Disease,2023-10-04,2023-10-25,ICU admission,True,Improved,Care Hospital
+783,6,Female,Diabetes,2023-01-29,2023-02-09,Accident case,False,Critical,Fortis Hospital
+784,10,Male,Cancer,2023-04-30,2023-05-30,Surgery required,False,Improved,Apollo Hospital
+785,32,Other,Cancer,2023-11-13,2023-11-15,Surgery required,True,Critical,Global Health Center
+786,13,Female,Heart Disease,2023-06-07,2023-07-04,Surgery required,True,Improved,Global Health Center
+787,79,Male,Diabetes,2023-09-12,2023-10-02,Accident case,False,Recovered,Apollo Hospital
+788,88,Other,Heart Disease,2023-06-16,2023-06-20,Surgery required,False,Critical,Global Health Center
+789,43,Male,Diabetes,2023-10-31,2023-11-06,Routine checkup,True,Deceased,City Hospital
+790,71,Male,Hypertension,2023-12-23,2024-01-04,Accident case,True,Critical,Global Health Center
+791,49,Male,Diabetes,2023-11-20,2023-12-10,ICU admission,True,Improved,Global Health Center
+792,12,Other,Cancer,2023-04-02,2023-05-02,Routine checkup,False,Deceased,City Hospital
+793,82,Female,Heart Disease,2023-04-16,2023-04-21,ICU admission,False,Critical,City Hospital
+794,5,Other,Asthma,2023-11-09,2023-12-02,ICU admission,True,Recovered,Care Hospital
+795,72,Male,Asthma,2023-08-03,2023-08-04,Severe symptoms,True,Recovered,Fortis Hospital
+796,60,Other,Cancer,2023-09-17,2023-09-25,Accident case,False,Improved,City Hospital
+797,20,Other,Hypertension,2023-02-27,2023-03-25,ICU admission,True,Critical,Global Health Center
+798,47,Female,Asthma,2023-01-28,2023-02-18,Referred by doctor,False,Recovered,Fortis Hospital
+799,14,Other,Diabetes,2023-08-21,2023-08-23,Surgery required,True,Improved,Apollo Hospital
+800,10,Male,Cancer,2023-09-21,2023-09-25,ICU admission,False,Deceased,City Hospital
+801,42,Male,Diabetes,2023-12-13,2024-01-11,Emergency admission,True,Improved,City Hospital
+802,26,Female,Asthma,2023-07-31,2023-08-28,Severe symptoms,False,Deceased,Global Health Center
+803,28,Other,Hypertension,2023-08-12,2023-08-17,Surgery required,False,Recovered,City Hospital
+804,25,Other,COVID-19,2023-08-23,2023-09-16,Routine checkup,True,Recovered,City Hospital
+805,73,Male,COVID-19,2023-01-17,2023-02-09,Surgery required,True,Deceased,Apollo Hospital
+806,44,Male,COVID-19,2023-08-03,2023-08-09,Surgery required,True,Critical,Global Health Center
+807,67,Female,Asthma,2023-07-30,2023-08-27,ICU admission,False,Recovered,Global Health Center
+808,32,Male,COVID-19,2023-08-08,2023-09-01,Referred by doctor,True,Critical,Fortis Hospital
+809,6,Male,Hypertension,2023-01-03,2023-01-17,Follow-up admission,False,Deceased,Apollo Hospital
+810,13,Female,Hypertension,2023-12-23,2024-01-19,Accident case,True,Improved,Apollo Hospital
+811,46,Female,Asthma,2023-04-22,2023-04-27,Severe symptoms,True,Deceased,Care Hospital
+812,59,Other,Cancer,2023-03-24,2023-04-16,Follow-up admission,False,Deceased,City Hospital
+813,24,Female,Cancer,2023-12-27,2024-01-09,ICU admission,True,Improved,Apollo Hospital
+814,68,Male,COVID-19,2023-12-20,2023-12-31,Referred by doctor,False,Critical,Global Health Center
+815,43,Other,Diabetes,2023-11-14,2023-12-13,Emergency admission,True,Improved,Apollo Hospital
+816,80,Male,COVID-19,2023-07-07,2023-07-22,Emergency admission,True,Improved,Fortis Hospital
+817,27,Male,COVID-19,2023-12-30,2024-01-24,Accident case,True,Deceased,Fortis Hospital
+818,29,Female,COVID-19,2023-12-26,2024-01-02,Routine checkup,False,Recovered,Global Health Center
+819,45,Female,Hypertension,2023-02-02,2023-02-14,Severe symptoms,False,Recovered,Apollo Hospital
+820,87,Other,Diabetes,2023-11-14,2023-11-26,Accident case,False,Improved,Global Health Center
+821,23,Female,Diabetes,2023-07-20,2023-08-18,Severe symptoms,True,Recovered,Global Health Center
+822,64,Male,Asthma,2023-12-23,2023-12-28,Follow-up admission,False,Deceased,Fortis Hospital
+823,45,Female,Hypertension,2023-03-09,2023-03-25,Follow-up admission,False,Critical,Global Health Center
+824,30,Other,Cancer,2023-01-12,2023-02-09,Emergency admission,False,Recovered,Care Hospital
+825,86,Other,Heart Disease,2023-09-06,2023-09-25,ICU admission,False,Recovered,Fortis Hospital
+826,40,Male,COVID-19,2023-03-09,2023-04-07,Accident case,False,Recovered,Care Hospital
+827,46,Female,Hypertension,2023-01-25,2023-01-30,Surgery required,True,Recovered,City Hospital
+828,89,Other,Asthma,2023-03-31,2023-04-27,Surgery required,True,Improved,Global Health Center
+829,17,Female,COVID-19,2023-06-12,2023-07-01,Emergency admission,True,Critical,Fortis Hospital
+830,86,Female,COVID-19,2023-12-29,2023-12-31,Surgery required,False,Deceased,Fortis Hospital
+831,39,Male,Diabetes,2023-03-25,2023-04-12,Referred by doctor,False,Critical,Apollo Hospital
+832,1,Other,Heart Disease,2023-06-13,2023-06-18,Emergency admission,False,Deceased,Care Hospital
+833,19,Other,Cancer,2023-10-21,2023-11-12,ICU admission,False,Improved,Apollo Hospital
+834,87,Other,Diabetes,2023-01-21,2023-01-26,Routine checkup,True,Deceased,Fortis Hospital
+835,46,Male,COVID-19,2023-04-23,2023-05-08,Follow-up admission,True,Critical,Care Hospital
+836,11,Other,Hypertension,2023-04-11,2023-04-12,Severe symptoms,False,Critical,Apollo Hospital
+837,78,Other,Diabetes,2023-06-12,2023-07-02,Emergency admission,False,Critical,Apollo Hospital
+838,48,Male,COVID-19,2023-07-09,2023-07-22,Emergency admission,False,Recovered,Apollo Hospital
+839,28,Other,Hypertension,2023-10-15,2023-10-18,Referred by doctor,False,Recovered,City Hospital
+840,54,Male,Heart Disease,2023-08-06,2023-08-30,Severe symptoms,True,Critical,Care Hospital
+841,68,Female,Diabetes,2023-09-01,2023-09-29,Referred by doctor,True,Improved,Apollo Hospital
+842,35,Female,Asthma,2023-11-24,2023-12-24,ICU admission,True,Critical,City Hospital
+843,71,Female,Diabetes,2023-07-15,2023-07-25,Routine checkup,False,Deceased,Fortis Hospital
+844,4,Male,Asthma,2023-08-26,2023-09-03,Routine checkup,False,Deceased,Global Health Center
+845,37,Female,Asthma,2023-12-01,2023-12-23,ICU admission,True,Improved,Global Health Center
+846,9,Other,Cancer,2023-05-22,2023-06-07,Emergency admission,False,Deceased,Care Hospital
+847,61,Other,Diabetes,2023-11-18,2023-12-10,Emergency admission,True,Recovered,City Hospital
+848,19,Female,Hypertension,2023-10-25,2023-10-27,Surgery required,False,Critical,Global Health Center
+849,54,Other,COVID-19,2023-05-20,2023-06-01,Follow-up admission,False,Recovered,Fortis Hospital
+850,10,Other,Asthma,2023-11-24,2023-12-24,Surgery required,True,Critical,Fortis Hospital
+851,41,Other,COVID-19,2023-06-15,2023-07-13,Routine checkup,False,Improved,Fortis Hospital
+852,19,Male,Asthma,2023-10-24,2023-11-05,Routine checkup,False,Deceased,Apollo Hospital
+853,21,Male,Asthma,2023-06-24,2023-07-24,Surgery required,True,Critical,Fortis Hospital
+854,68,Other,Cancer,2023-11-11,2023-12-04,Severe symptoms,False,Deceased,Global Health Center
+855,17,Male,Hypertension,2023-03-01,2023-03-28,Emergency admission,False,Recovered,City Hospital
+856,77,Other,COVID-19,2023-08-15,2023-09-13,Surgery required,False,Improved,Global Health Center
+857,89,Male,Cancer,2023-04-24,2023-04-29,Accident case,False,Critical,City Hospital
+858,55,Other,Diabetes,2023-03-08,2023-03-11,Severe symptoms,True,Deceased,Apollo Hospital
+859,14,Male,Cancer,2023-01-22,2023-01-29,Follow-up admission,False,Improved,Care Hospital
+860,39,Other,Diabetes,2023-01-23,2023-01-26,Severe symptoms,True,Critical,Fortis Hospital
+861,86,Female,Diabetes,2023-04-13,2023-04-19,Severe symptoms,True,Recovered,Fortis Hospital
+862,21,Other,Cancer,2023-06-28,2023-07-10,Accident case,True,Improved,Fortis Hospital
+863,28,Other,Asthma,2023-01-08,2023-01-25,Routine checkup,True,Improved,Global Health Center
+864,65,Other,Hypertension,2023-04-20,2023-05-20,Emergency admission,True,Deceased,Global Health Center
+865,46,Female,Hypertension,2023-04-03,2023-04-30,Accident case,True,Deceased,Global Health Center
+866,60,Male,Heart Disease,2023-06-10,2023-06-14,Surgery required,False,Recovered,Care Hospital
+867,6,Male,COVID-19,2023-10-13,2023-11-06,ICU admission,True,Deceased,Care Hospital
+868,40,Other,Hypertension,2023-08-22,2023-09-11,Accident case,False,Recovered,Apollo Hospital
+869,9,Female,Cancer,2023-04-07,2023-05-05,Emergency admission,True,Improved,Apollo Hospital
+870,51,Female,Heart Disease,2023-12-11,2023-12-15,Severe symptoms,True,Critical,Apollo Hospital
+871,76,Male,Cancer,2023-07-25,2023-08-17,Surgery required,True,Recovered,City Hospital
+872,77,Female,Diabetes,2023-06-23,2023-06-30,Accident case,False,Deceased,Care Hospital
+873,35,Other,Hypertension,2023-10-25,2023-11-13,Emergency admission,False,Deceased,Apollo Hospital
+874,19,Female,Diabetes,2023-09-19,2023-09-28,Severe symptoms,False,Deceased,Apollo Hospital
+875,18,Male,Diabetes,2023-04-29,2023-05-20,Follow-up admission,True,Deceased,Global Health Center
+876,78,Other,COVID-19,2023-04-02,2023-04-15,Surgery required,False,Improved,Global Health Center
+877,67,Female,Hypertension,2023-12-05,2023-12-30,Accident case,False,Deceased,Apollo Hospital
+878,70,Female,Heart Disease,2023-09-16,2023-09-25,Follow-up admission,True,Deceased,Global Health Center
+879,41,Female,Hypertension,2023-07-16,2023-07-31,ICU admission,True,Improved,City Hospital
+880,39,Other,Asthma,2023-10-13,2023-11-04,ICU admission,False,Critical,Care Hospital
+881,15,Other,Cancer,2023-07-19,2023-08-04,ICU admission,False,Deceased,Fortis Hospital
+882,8,Female,COVID-19,2023-03-22,2023-04-08,ICU admission,False,Recovered,Care Hospital
+883,4,Other,Diabetes,2023-06-14,2023-06-16,Surgery required,False,Recovered,Fortis Hospital
+884,81,Female,Hypertension,2023-01-14,2023-02-08,Severe symptoms,False,Recovered,Care Hospital
+885,8,Other,Asthma,2023-07-30,2023-08-11,Accident case,True,Recovered,Fortis Hospital
+886,89,Male,COVID-19,2023-02-13,2023-03-15,Severe symptoms,False,Critical,Global Health Center
+887,5,Female,Cancer,2023-10-03,2023-10-14,Referred by doctor,False,Recovered,Global Health Center
+888,76,Male,COVID-19,2023-12-23,2024-01-08,Referred by doctor,False,Recovered,Fortis Hospital
+889,63,Male,Cancer,2023-02-20,2023-03-18,Accident case,False,Deceased,Fortis Hospital
+890,22,Other,COVID-19,2023-12-08,2023-12-19,Emergency admission,False,Critical,Apollo Hospital
+891,10,Other,Asthma,2023-11-22,2023-12-20,Routine checkup,False,Improved,Care Hospital
+892,29,Other,Cancer,2023-10-21,2023-11-03,Severe symptoms,True,Recovered,Care Hospital
+893,68,Female,Hypertension,2023-02-04,2023-02-23,Accident case,False,Improved,Care Hospital
+894,39,Female,Cancer,2023-09-16,2023-10-12,Emergency admission,True,Deceased,Apollo Hospital
+895,66,Female,Cancer,2023-05-09,2023-05-29,Surgery required,True,Critical,Fortis Hospital
+896,85,Other,Hypertension,2023-09-13,2023-09-20,Routine checkup,False,Improved,Fortis Hospital
+897,60,Male,Asthma,2023-04-13,2023-04-25,Surgery required,False,Deceased,Apollo Hospital
+898,9,Other,Asthma,2023-06-13,2023-07-11,Referred by doctor,False,Recovered,City Hospital
+899,77,Male,Hypertension,2023-05-12,2023-06-03,Accident case,True,Critical,City Hospital
+900,40,Female,Hypertension,2023-01-15,2023-01-23,Referred by doctor,False,Improved,City Hospital
+901,18,Male,COVID-19,2023-03-23,2023-04-01,Routine checkup,True,Improved,Apollo Hospital
+902,11,Female,Heart Disease,2023-01-11,2023-01-13,Routine checkup,True,Deceased,Care Hospital
+903,12,Female,Cancer,2023-12-10,2024-01-01,Surgery required,True,Improved,Fortis Hospital
+904,16,Other,Cancer,2023-09-14,2023-10-14,Routine checkup,False,Improved,City Hospital
+905,41,Female,Heart Disease,2023-11-04,2023-11-08,Referred by doctor,True,Deceased,City Hospital
+906,23,Male,COVID-19,2023-03-15,2023-03-19,ICU admission,False,Recovered,Fortis Hospital
+907,69,Female,Cancer,2023-01-29,2023-02-14,Severe symptoms,False,Deceased,Apollo Hospital
+908,36,Male,COVID-19,2023-12-16,2023-12-24,ICU admission,False,Recovered,Global Health Center
+909,78,Male,Cancer,2023-11-27,2023-12-26,Follow-up admission,True,Recovered,Fortis Hospital
+910,82,Other,COVID-19,2023-07-16,2023-07-26,Severe symptoms,True,Deceased,Apollo Hospital
+911,51,Female,COVID-19,2023-01-05,2023-02-04,Severe symptoms,True,Recovered,City Hospital
+912,57,Other,COVID-19,2023-03-24,2023-04-23,Referred by doctor,True,Recovered,Global Health Center
+913,53,Female,Cancer,2023-09-09,2023-09-25,Referred by doctor,True,Critical,Care Hospital
+914,46,Female,Heart Disease,2023-09-17,2023-09-20,Emergency admission,False,Improved,Global Health Center
+915,24,Other,Hypertension,2023-11-25,2023-12-16,Surgery required,True,Deceased,City Hospital
+916,41,Other,Diabetes,2023-11-18,2023-11-28,Severe symptoms,True,Critical,Fortis Hospital
+917,17,Other,Cancer,2023-11-29,2023-12-24,Referred by doctor,False,Deceased,Apollo Hospital
+918,23,Other,Heart Disease,2023-03-10,2023-03-19,Emergency admission,False,Critical,Global Health Center
+919,24,Female,Hypertension,2023-08-01,2023-08-13,Accident case,True,Improved,Fortis Hospital
+920,81,Male,Diabetes,2023-11-28,2023-12-18,ICU admission,True,Recovered,City Hospital
+921,80,Female,Heart Disease,2023-01-26,2023-02-08,Routine checkup,True,Improved,Care Hospital
+922,16,Male,Cancer,2023-03-29,2023-04-17,Referred by doctor,False,Deceased,Global Health Center
+923,27,Male,COVID-19,2023-04-25,2023-05-18,Routine checkup,False,Deceased,City Hospital
+924,27,Other,Asthma,2023-08-09,2023-09-06,Routine checkup,True,Deceased,City Hospital
+925,19,Male,COVID-19,2023-07-29,2023-08-24,Routine checkup,True,Deceased,City Hospital
+926,88,Other,Hypertension,2023-07-09,2023-07-28,Severe symptoms,True,Deceased,City Hospital
+927,51,Other,Asthma,2023-06-15,2023-07-08,Referred by doctor,False,Recovered,Global Health Center
+928,8,Male,COVID-19,2023-02-18,2023-03-08,Accident case,False,Recovered,Fortis Hospital
+929,77,Other,Cancer,2023-12-10,2024-01-05,Follow-up admission,True,Recovered,Fortis Hospital
+930,39,Female,Cancer,2023-11-14,2023-11-27,Emergency admission,True,Improved,Fortis Hospital
+931,22,Other,Hypertension,2023-04-02,2023-04-11,Emergency admission,False,Critical,Global Health Center
+932,68,Female,Asthma,2023-06-12,2023-07-05,Routine checkup,True,Recovered,Global Health Center
+933,36,Other,COVID-19,2023-03-07,2023-03-23,Referred by doctor,False,Recovered,Fortis Hospital
+934,41,Female,Asthma,2023-05-16,2023-06-02,Emergency admission,False,Critical,Fortis Hospital
+935,57,Male,Asthma,2023-12-03,2023-12-24,Surgery required,True,Critical,City Hospital
+936,34,Male,Cancer,2023-01-19,2023-02-04,ICU admission,False,Improved,Apollo Hospital
+937,46,Other,Heart Disease,2023-01-21,2023-02-05,ICU admission,False,Deceased,Global Health Center
+938,45,Male,Asthma,2023-03-17,2023-03-21,Routine checkup,True,Critical,Fortis Hospital
+939,85,Other,Asthma,2023-05-20,2023-06-08,Follow-up admission,True,Deceased,Global Health Center
+940,64,Other,Diabetes,2023-05-07,2023-06-01,Emergency admission,True,Recovered,Global Health Center
+941,76,Male,COVID-19,2023-07-21,2023-08-02,Surgery required,True,Improved,Apollo Hospital
+942,62,Female,Cancer,2023-12-29,2024-01-20,Routine checkup,True,Recovered,Global Health Center
+943,58,Female,Cancer,2023-12-02,2023-12-22,Surgery required,True,Improved,Care Hospital
+944,8,Other,Diabetes,2023-06-15,2023-07-11,Referred by doctor,True,Deceased,Care Hospital
+945,52,Male,Diabetes,2023-04-02,2023-04-10,Accident case,True,Deceased,Apollo Hospital
+946,84,Male,Diabetes,2023-05-26,2023-06-16,Routine checkup,False,Deceased,Care Hospital
+947,17,Female,Cancer,2023-12-17,2024-01-06,Severe symptoms,False,Critical,Apollo Hospital
+948,50,Female,COVID-19,2023-08-17,2023-09-15,Referred by doctor,True,Deceased,Care Hospital
+949,56,Other,Hypertension,2023-11-11,2023-11-17,Severe symptoms,True,Recovered,Apollo Hospital
+950,83,Other,Cancer,2023-12-13,2023-12-21,Surgery required,False,Improved,Care Hospital
+951,11,Female,COVID-19,2023-08-28,2023-09-11,Surgery required,True,Recovered,City Hospital
+952,38,Other,Diabetes,2023-09-25,2023-10-09,Severe symptoms,True,Improved,Fortis Hospital
+953,13,Female,Cancer,2023-08-06,2023-08-20,Routine checkup,False,Recovered,Fortis Hospital
+954,65,Male,Diabetes,2023-02-11,2023-03-08,ICU admission,True,Critical,Apollo Hospital
+955,54,Other,COVID-19,2023-01-24,2023-01-27,Emergency admission,False,Deceased,Fortis Hospital
+956,24,Male,Asthma,2023-05-16,2023-05-27,Severe symptoms,False,Improved,Apollo Hospital
+957,1,Female,Diabetes,2023-10-01,2023-10-02,Follow-up admission,True,Deceased,Apollo Hospital
+958,85,Other,Heart Disease,2023-12-21,2024-01-03,ICU admission,False,Recovered,Apollo Hospital
+959,17,Male,Diabetes,2023-06-04,2023-06-07,Accident case,True,Improved,City Hospital
+960,62,Other,Asthma,2023-01-14,2023-01-21,Accident case,False,Critical,Global Health Center
+961,60,Male,Hypertension,2023-06-04,2023-06-29,Referred by doctor,True,Improved,City Hospital
+962,90,Female,Hypertension,2023-03-20,2023-04-13,ICU admission,True,Deceased,Fortis Hospital
+963,38,Other,Hypertension,2023-05-05,2023-05-12,Follow-up admission,False,Improved,Global Health Center
+964,56,Female,Hypertension,2023-11-19,2023-12-17,Routine checkup,True,Deceased,Apollo Hospital
+965,76,Other,Heart Disease,2023-09-06,2023-09-23,ICU admission,True,Improved,Fortis Hospital
+966,74,Female,Heart Disease,2023-01-10,2023-01-24,Severe symptoms,False,Deceased,Apollo Hospital
+967,80,Other,COVID-19,2023-03-01,2023-03-17,ICU admission,False,Improved,City Hospital
+968,25,Female,COVID-19,2023-05-28,2023-06-21,ICU admission,True,Critical,Fortis Hospital
+969,78,Other,Cancer,2023-12-17,2023-12-28,ICU admission,True,Recovered,Apollo Hospital
+970,87,Other,Cancer,2023-08-02,2023-08-29,Emergency admission,False,Critical,Fortis Hospital
+971,89,Other,Diabetes,2023-04-17,2023-04-27,ICU admission,True,Critical,City Hospital
+972,63,Male,Hypertension,2023-03-22,2023-04-11,ICU admission,False,Critical,City Hospital
+973,3,Female,COVID-19,2023-10-13,2023-10-15,Emergency admission,True,Critical,Fortis Hospital
+974,9,Female,Hypertension,2023-01-17,2023-02-12,Severe symptoms,True,Improved,Fortis Hospital
+975,34,Female,COVID-19,2023-04-25,2023-05-11,Follow-up admission,False,Critical,Fortis Hospital
+976,14,Other,Diabetes,2023-11-06,2023-11-28,ICU admission,False,Improved,Global Health Center
+977,14,Other,Diabetes,2023-11-09,2023-11-29,Severe symptoms,True,Improved,City Hospital
+978,38,Other,Hypertension,2023-07-05,2023-07-11,ICU admission,True,Critical,Care Hospital
+979,18,Male,Asthma,2023-06-21,2023-07-18,ICU admission,False,Improved,City Hospital
+980,37,Other,Asthma,2023-08-31,2023-09-11,Severe symptoms,False,Recovered,Apollo Hospital
+981,86,Male,Asthma,2023-07-04,2023-07-25,Referred by doctor,True,Critical,Apollo Hospital
+982,53,Female,Heart Disease,2023-07-31,2023-08-30,Emergency admission,True,Deceased,City Hospital
+983,67,Male,Diabetes,2023-01-06,2023-01-29,Emergency admission,False,Deceased,City Hospital
+984,51,Male,Cancer,2023-08-11,2023-08-13,Surgery required,True,Recovered,Apollo Hospital
+985,88,Other,Heart Disease,2023-07-25,2023-08-23,Routine checkup,False,Recovered,Global Health Center
+986,68,Other,Asthma,2023-05-24,2023-06-22,Referred by doctor,False,Critical,Fortis Hospital
+987,80,Other,Hypertension,2023-11-16,2023-12-12,Emergency admission,False,Critical,Care Hospital
+988,69,Female,Hypertension,2023-02-13,2023-02-15,Surgery required,False,Critical,Global Health Center
+989,40,Other,COVID-19,2023-09-19,2023-10-07,Surgery required,True,Improved,Fortis Hospital
+990,31,Female,Cancer,2023-10-31,2023-11-09,Referred by doctor,True,Improved,Care Hospital
+991,65,Female,Diabetes,2023-05-13,2023-06-03,Follow-up admission,True,Deceased,Care Hospital
+992,1,Female,COVID-19,2023-10-21,2023-11-14,Accident case,True,Recovered,Care Hospital
+993,74,Other,Asthma,2023-05-26,2023-06-17,Referred by doctor,True,Improved,Care Hospital
+994,25,Female,Hypertension,2023-09-22,2023-10-11,Severe symptoms,True,Deceased,Apollo Hospital
+995,8,Female,Asthma,2023-02-11,2023-02-14,ICU admission,True,Deceased,Global Health Center
+996,68,Female,Heart Disease,2023-07-09,2023-07-31,Referred by doctor,False,Deceased,Apollo Hospital
+997,63,Other,Hypertension,2023-08-14,2023-09-06,Surgery required,True,Critical,Apollo Hospital
+998,17,Other,Heart Disease,2023-12-31,2024-01-15,Severe symptoms,True,Deceased,Apollo Hospital
+999,21,Other,COVID-19,2023-01-17,2023-02-10,Severe symptoms,False,Improved,Global Health Center
+1000,38,Male,Heart Disease,2023-07-09,2023-07-28,Surgery required,True,Recovered,Care Hospital
